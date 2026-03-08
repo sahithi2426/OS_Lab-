@@ -1,0 +1,1759 @@
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/addrspace.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/addrspace.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/alarm.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/alarm.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/bitmap.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/bitmap.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/console.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/console.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/debug.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/debug.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/directory.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/directory.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/disk.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/disk.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/exception.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/exception.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/filehdr.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/filehdr.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/filesys.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/filesys.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/interrupt.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/interrupt.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/kernel.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/kernel.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/libtest.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/libtest.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/machine.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/machine.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/main.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/main.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/mipssim.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/mipssim.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/nachos and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/nachos differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/network.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/network.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/openfile.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/openfile.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/pbitmap.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/pbitmap.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/pcb.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/pcb.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/post.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/post.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/ptable.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/ptable.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/scheduler.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/scheduler.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/sem.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/sem.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/stable.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/stable.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/stats.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/stats.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/synchconsole.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/synchconsole.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/synchdisk.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/synchdisk.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/synch.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/synch.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/sysdep.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/sysdep.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/thread.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/thread.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/timer.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/timer.o differ
+Binary files OS_Lab-P/nachos-project-master/code/build.linux/translate.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/build.linux/translate.o differ
+diff -ruN OS_Lab-P/nachos-project-master/code/lib/list.h OS_Lab-/oslab_Sleep/nachos-project-master/code/lib/list.h
+--- OS_Lab-P/nachos-project-master/code/lib/list.h	2026-02-25 16:37:30.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/lib/list.h	2026-03-08 17:20:14.017487021 +0530
+@@ -73,7 +73,7 @@
+     void SelfTest(T *p, int numEntries);
+     // verify module is working
+ 
+-   protected:
++   //protected:
+     //ListElement<T> *first;  // Head of the list, NULL if list is empty
+     ListElement<T> *last;   // Last element of list
+     int numInList;          // number of elements in list
+diff -ruN OS_Lab-P/nachos-project-master/code/machine/interrupt.cc OS_Lab-/oslab_Sleep/nachos-project-master/code/machine/interrupt.cc
+--- OS_Lab-P/nachos-project-master/code/machine/interrupt.cc	2022-01-22 11:29:21.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/machine/interrupt.cc	2026-03-08 17:19:02.457841396 +0530
+@@ -158,6 +158,13 @@
+                                  // (interrupt handlers run with
+                                  // interrupts disabled)
+     CheckIfDue(FALSE);           // check for pending interrupts
++    bool someThreadWoken = kernel->scheduler->checkBlockedList(kernel->stats->totalTicks, false);
++if(someThreadWoken) {
++    status = SystemMode;
++    kernel->currentThread->Yield();
++    status = oldStatus;
++}
++
+     ChangeLevel(IntOff, IntOn);  // re-enable interrupts
+     if (yieldOnReturn) {         // if the timer device handler asked
+                                  // for a context switch, ok to do it now
+Binary files OS_Lab-P/nachos-project-master/code/test/abs and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/abs differ
+Binary files OS_Lab-P/nachos-project-master/code/test/abs.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/abs.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/add and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/add differ
+Binary files OS_Lab-P/nachos-project-master/code/test/add2 and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/add2 differ
+Binary files OS_Lab-P/nachos-project-master/code/test/add2.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/add2.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/add.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/add.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/ascii and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/ascii differ
+Binary files OS_Lab-P/nachos-project-master/code/test/ascii.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/ascii.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/bubblesort and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/bubblesort differ
+Binary files OS_Lab-P/nachos-project-master/code/test/bubblesort.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/bubblesort.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/char_io and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/char_io differ
+Binary files OS_Lab-P/nachos-project-master/code/test/char_io.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/char_io.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/create_file and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/create_file differ
+Binary files OS_Lab-P/nachos-project-master/code/test/create_file.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/create_file.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/exec and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/exec differ
+Binary files OS_Lab-P/nachos-project-master/code/test/exec.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/exec.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/halt and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/halt differ
+Binary files OS_Lab-P/nachos-project-master/code/test/halt.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/halt.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/help and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/help differ
+Binary files OS_Lab-P/nachos-project-master/code/test/help.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/help.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/main and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/main differ
+Binary files OS_Lab-P/nachos-project-master/code/test/main.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/main.coff differ
+diff -ruN OS_Lab-P/nachos-project-master/code/test/Makefile OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Makefile
+--- OS_Lab-P/nachos-project-master/code/test/Makefile	2026-02-25 16:28:28.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Makefile	2026-03-08 17:22:43.577324889 +0530
+@@ -112,7 +112,7 @@
+ PROGRAMS = unknownhost
+ else
+ # change this if you create a new test program!
+-PROGRAMS =add2 abs add halt shell matmult sort segments test_syscall num_io char_io random str_io ascii bubblesort help create_file open_file readwrite exec test_sem sinhvien voinuoc main
++PROGRAMS =Sleep2Test add2 abs add halt shell matmult sort segments test_syscall num_io char_io random str_io ascii bubblesort help create_file open_file readwrite exec test_sem sinhvien voinuoc main
+ endif
+ 
+ all: $(PROGRAMS)
+@@ -147,6 +147,12 @@
+ 	$(LD) $(LDFLAGS) start.o abs.o -o abs.coff
+ 	$(COFF2NOFF) abs.coff abs
+ 
++Sleep2Test.o: Sleep2Test.c
++	$(CC) $(CFLAGS) -c Sleep2Test.c
++
++Sleep2Test: Sleep2Test.o start.o
++	$(LD) $(LDFLAGS) start.o Sleep2Test.o -o Sleep2Test.coff
++	$(COFF2NOFF) Sleep2Test.coff Sleep2Test
+ shell.o: shell.c
+ 	$(CC) $(CFLAGS) -c shell.c
+ shell: shell.o start.o
+Binary files OS_Lab-P/nachos-project-master/code/test/matmult and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/matmult differ
+Binary files OS_Lab-P/nachos-project-master/code/test/matmult.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/matmult.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/num_io and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/num_io differ
+Binary files OS_Lab-P/nachos-project-master/code/test/num_io.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/num_io.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/open_file and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/open_file differ
+Binary files OS_Lab-P/nachos-project-master/code/test/open_file.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/open_file.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/random and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/random differ
+Binary files OS_Lab-P/nachos-project-master/code/test/random.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/random.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/readwrite and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/readwrite differ
+Binary files OS_Lab-P/nachos-project-master/code/test/readwrite.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/readwrite.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/segments and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/segments differ
+Binary files OS_Lab-P/nachos-project-master/code/test/segments.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/segments.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/shell and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/shell differ
+Binary files OS_Lab-P/nachos-project-master/code/test/shell.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/shell.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/sinhvien and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/sinhvien differ
+Binary files OS_Lab-P/nachos-project-master/code/test/sinhvien.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/sinhvien.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/Sleep2Test and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Sleep2Test differ
+diff -ruN OS_Lab-P/nachos-project-master/code/test/Sleep2Test.c OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Sleep2Test.c
+--- OS_Lab-P/nachos-project-master/code/test/Sleep2Test.c	1970-01-01 05:30:00.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Sleep2Test.c	2026-03-08 17:20:35.761432301 +0530
+@@ -0,0 +1,8 @@
++#include "syscall.h"
++
++int main()
++{
++    PrintString("Going to sleep for 5\n");
++    Sleep2(5000000);
++    PrintString("Woke up after 5\n");
++}
+Binary files OS_Lab-P/nachos-project-master/code/test/Sleep2Test.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Sleep2Test.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/Sleep2Test.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/Sleep2Test.o differ
+Binary files OS_Lab-P/nachos-project-master/code/test/sort and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/sort differ
+Binary files OS_Lab-P/nachos-project-master/code/test/sort.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/sort.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/start.o and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/start.o differ
+diff -ruN OS_Lab-P/nachos-project-master/code/test/start.S OS_Lab-/oslab_Sleep/nachos-project-master/code/test/start.S
+--- OS_Lab-P/nachos-project-master/code/test/start.S	2026-02-17 10:16:30.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/test/start.S	2026-03-08 17:28:54.078069861 +0530
+@@ -83,8 +83,18 @@
+ 	j	$31
+ 	.end Exec
+ 
+-	.globl ExecV
+-	.ent	ExecV
++	.globl Sleep2
++	.ent	Sleep2
++
++Sleep2:
++        addiu $2,$0,SC_Sleep2
++        syscall
++        j       $31
++        .end Sleep2
++
++        .globl ExecV
++        .ent    ExecV
++
+ ExecV:
+ 	addiu $2,$0,SC_ExecV
+ 	syscall
+Binary files OS_Lab-P/nachos-project-master/code/test/str_io and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/str_io differ
+Binary files OS_Lab-P/nachos-project-master/code/test/str_io.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/str_io.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/test_sem and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/test_sem differ
+Binary files OS_Lab-P/nachos-project-master/code/test/test_sem.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/test_sem.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/test_syscall and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/test_syscall differ
+Binary files OS_Lab-P/nachos-project-master/code/test/test_syscall.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/test_syscall.coff differ
+Binary files OS_Lab-P/nachos-project-master/code/test/voinuoc and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/voinuoc differ
+Binary files OS_Lab-P/nachos-project-master/code/test/voinuoc.coff and OS_Lab-/oslab_Sleep/nachos-project-master/code/test/voinuoc.coff differ
+diff -ruN OS_Lab-P/nachos-project-master/code/threads/scheduler.cc OS_Lab-/oslab_Sleep/nachos-project-master/code/threads/scheduler.cc
+--- OS_Lab-P/nachos-project-master/code/threads/scheduler.cc	2026-02-25 17:16:44.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/threads/scheduler.cc	2026-03-08 17:17:30.121638110 +0530
+@@ -29,12 +29,29 @@
+ // 	Initialize the list of ready but not running threads.
+ //	Initially, no ready threads.
+ //----------------------------------------------------------------------
++
++// Callback object to wake up sleeping threads
++class WakeUpCallback : public CallBackObj {
++    public:
++        void CallBack() {
++            kernel->scheduler->checkBlockedList(kernel->stats->totalTicks, false);
++        }
++};
++
++// Constructor for SleepingThread
++SleepingThread::SleepingThread(Thread* thread, int time){
++    sleptThread = thread;
++    whenToWake = time;
++}
++
++
+ int compare(Thread *t1, Thread *t2) {
+     return (t2->priority - t1->priority)/abs(t2->priority - t1->priority);
+ }
+ 
+ Scheduler::Scheduler() {
+     readyList = new SortedList<Thread *>(compare);
++    blockedList = new List<SleepingThread*>;
+     toBeDestroyed = NULL;
+ }
+ 
+@@ -165,6 +182,42 @@
+     }
+ }
+ 
++
++void Scheduler::pushIntoBlockedList(Thread* thread, int time) {
++    if(thread == NULL){ ASSERT(thread != NULL); }
++    thread->setStatus(BLOCKED);
++    IntStatus oldLevel = kernel->interrupt->SetLevel(IntOff);
++    SleepingThread* goingToSleep = new SleepingThread(thread, time);
++    blockedList->Append(goingToSleep);
++    WakeUpCallback* wcb = new WakeUpCallback();
++    kernel->interrupt->Schedule(wcb, time, TimerInt);
++    Thread* nextThread;
++    while((nextThread = this->FindNextToRun()) == NULL){
++        kernel->interrupt->Idle();
++    }
++    this->Run(nextThread, FALSE);
++    kernel->interrupt->SetLevel(oldLevel);
++}
++
++bool Scheduler::checkBlockedList(int currentTime, bool advanceTime) {
++    if(advanceTime){ kernel->stats->totalTicks += 1; }
++    ListElement<SleepingThread*> *ptr;
++    bool someThreadWoken = false;
++    for (ptr = blockedList->first; ptr != NULL; ptr = ptr->next) {
++        volatile int currentTicks = kernel->stats->totalTicks;
++        if(ptr->item->whenToWake <= currentTicks) {
++            SleepingThread* toBeWoken = ptr->item;
++            blockedList->Remove(toBeWoken);
++            readyList->Insert(toBeWoken->sleptThread);
++            toBeWoken->sleptThread->setStatus(READY);
++            someThreadWoken = true;
++        }
++    }
++    return someThreadWoken;
++}
++
++
++
+ //----------------------------------------------------------------------
+ // Scheduler::Print
+ // 	Print the scheduler state -- in other words, the contents of
+diff -ruN OS_Lab-P/nachos-project-master/code/threads/scheduler.h OS_Lab-/oslab_Sleep/nachos-project-master/code/threads/scheduler.h
+--- OS_Lab-P/nachos-project-master/code/threads/scheduler.h	2026-02-25 16:23:00.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/threads/scheduler.h	2026-03-08 17:15:09.530470834 +0530
+@@ -17,6 +17,14 @@
+ // the data structures and operations needed to keep track of which
+ // thread is running, and which threads are ready but not running.
+ 
++// Add BEFORE the Scheduler class definition
++class SleepingThread {
++    public:
++        SleepingThread(Thread* thread, int time);
++        Thread* sleptThread;
++        int whenToWake;
++};
++
+ class Scheduler {
+    public:
+     Scheduler();   // Initialize list of ready threads
+@@ -35,12 +43,18 @@
+     void Print();               // Print contents of ready list
+ 
+     // SelfTest for scheduler is implemented in class Thread
++    // Inside the Scheduler class (public section), add these 3 methods:
++    bool isBlockedListEmpty();
++    void pushIntoBlockedList(Thread* thread, int time);
++    bool checkBlockedList(int currentTime, bool advanceTime);
+ 
+    private:
+     SortedList<Thread*>* readyList;  // queue of threads that are ready to run,
+                                // but not running
+     Thread* toBeDestroyed;     // finishing thread to be destroyed
+                                // by the next thread that runs
++    // Inside the Scheduler class (private section), add:
++    List<SleepingThread*>* blockedList;
+ };
+ 
+ #endif  // SCHEDULER_H
+diff -ruN OS_Lab-P/nachos-project-master/code/userprog/exception.cc OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/exception.cc
+--- OS_Lab-P/nachos-project-master/code/userprog/exception.cc	2026-02-17 10:16:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/exception.cc	2026-03-08 17:13:47.089562013 +0530
+@@ -154,6 +154,14 @@
+     return move_program_counter();
+ }
+ 
++// Add this function before handle_SC_ReadNum()
++void handle_SC_Sleep2() {
++    int timeReq = (int)kernel->machine->ReadRegister(4);
++    SysSleep2(timeReq);
++    return move_program_counter();
++}
++
++
+ void handle_SC_Abs() {
+     DEBUG(dbgSys, "Abs " << kernel->machine->ReadRegister(4) <<  "\n");
+ 
+@@ -438,6 +446,8 @@
+                     return handle_SC_Add();
+                 case SC_Abs:
+                     return handle_SC_Abs();
++		case SC_Sleep2:
++		    return handle_SC_Sleep2();
+                 case SC_ReadNum:
+                     return handle_SC_ReadNum();
+                 case SC_PrintNum:
+diff -ruN OS_Lab-P/nachos-project-master/code/userprog/ksyscall.h OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/ksyscall.h
+--- OS_Lab-P/nachos-project-master/code/userprog/ksyscall.h	2026-02-17 10:16:04.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/ksyscall.h	2026-03-08 17:12:36.865806259 +0530
+@@ -20,6 +20,11 @@
+ 
+ int SysAdd(int op1, int op2) { return op1 + op2; }
+ int SysAbs(int op1) {if(op1>0) return op1; else return -op1;}
++// Add before SysExec() function
++void SysSleep2(int time){
++    int whenToWake = kernel->stats->totalTicks + time;
++    kernel->scheduler->pushIntoBlockedList(kernel->currentThread, whenToWake);
++}
+ int SysReadNum() {
+     readUntilBlank();
+ 
+diff -ruN OS_Lab-P/nachos-project-master/code/userprog/syscall.h OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/syscall.h
+--- OS_Lab-P/nachos-project-master/code/userprog/syscall.h	2026-02-17 10:16:16.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/code/userprog/syscall.h	2026-03-08 17:11:33.849549691 +0530
+@@ -49,6 +49,7 @@
+ #define SC_Signal 53
+ #define SC_GetPid 54
+ #define SC_Abs 55
++#define SC_Sleep2 57
+ #ifndef IN_ASM
+ 
+ /* The system call interface.  These are the operations the Nachos
+@@ -71,7 +72,7 @@
+ int Add(int op1, int op2);
+ int Abs(int op1);
+ int ReadNum();
+-
++void Sleep2(int time);
+ void PrintNum(int num);
+ 
+ char ReadChar();
+diff -ruN OS_Lab-P/nachos-project-master/.git/COMMIT_EDITMSG OS_Lab-/oslab_Sleep/nachos-project-master/.git/COMMIT_EDITMSG
+--- OS_Lab-P/nachos-project-master/.git/COMMIT_EDITMSG	2026-02-25 17:28:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/COMMIT_EDITMSG	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-priority_scheduler implemented
+diff -ruN OS_Lab-P/nachos-project-master/.git/config OS_Lab-/oslab_Sleep/nachos-project-master/.git/config
+--- OS_Lab-P/nachos-project-master/.git/config	2026-02-25 15:29:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/config	1970-01-01 05:30:00.000000000 +0530
+@@ -1,11 +0,0 @@
+-[core]
+-	repositoryformatversion = 0
+-	filemode = true
+-	bare = false
+-	logallrefupdates = true
+-[remote "origin"]
+-	url = https://github.com/MANDADI-PRANATHI/NachosProject.git
+-	fetch = +refs/heads/*:refs/remotes/origin/*
+-[user]
+-	name = MANDADI-PRANATHI
+-	email = cs23b030@iittp.ac.in
+diff -ruN OS_Lab-P/nachos-project-master/.git/description OS_Lab-/oslab_Sleep/nachos-project-master/.git/description
+--- OS_Lab-P/nachos-project-master/.git/description	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/description	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-Unnamed repository; edit this file 'description' to name the repository.
+diff -ruN OS_Lab-P/nachos-project-master/.git/HEAD OS_Lab-/oslab_Sleep/nachos-project-master/.git/HEAD
+--- OS_Lab-P/nachos-project-master/.git/HEAD	2026-02-25 15:28:40.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/HEAD	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-ref: refs/heads/main
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/applypatch-msg.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/applypatch-msg.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/applypatch-msg.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/applypatch-msg.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,15 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to check the commit log message taken by
+-# applypatch from an e-mail message.
+-#
+-# The hook should exit with non-zero status after issuing an
+-# appropriate message if it wants to stop the commit.  The hook is
+-# allowed to edit the commit message file.
+-#
+-# To enable this hook, rename this file to "applypatch-msg".
+-
+-. git-sh-setup
+-commitmsg="$(git rev-parse --git-path hooks/commit-msg)"
+-test -x "$commitmsg" && exec "$commitmsg" ${1+"$@"}
+-:
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/commit-msg.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/commit-msg.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/commit-msg.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/commit-msg.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,24 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to check the commit log message.
+-# Called by "git commit" with one argument, the name of the file
+-# that has the commit message.  The hook should exit with non-zero
+-# status after issuing an appropriate message if it wants to stop the
+-# commit.  The hook is allowed to edit the commit message file.
+-#
+-# To enable this hook, rename this file to "commit-msg".
+-
+-# Uncomment the below to add a Signed-off-by line to the message.
+-# Doing this in a hook is a bad idea in general, but the prepare-commit-msg
+-# hook is more suited to it.
+-#
+-# SOB=$(git var GIT_AUTHOR_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
+-# grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
+-
+-# This example catches duplicate Signed-off-by lines.
+-
+-test "" = "$(grep '^Signed-off-by: ' "$1" |
+-	 sort | uniq -c | sed -e '/^[ 	]*1[ 	]/d')" || {
+-	echo >&2 Duplicate Signed-off-by lines.
+-	exit 1
+-}
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/fsmonitor-watchman.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/fsmonitor-watchman.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/fsmonitor-watchman.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/fsmonitor-watchman.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,174 +0,0 @@
+-#!/usr/bin/perl
+-
+-use strict;
+-use warnings;
+-use IPC::Open2;
+-
+-# An example hook script to integrate Watchman
+-# (https://facebook.github.io/watchman/) with git to speed up detecting
+-# new and modified files.
+-#
+-# The hook is passed a version (currently 2) and last update token
+-# formatted as a string and outputs to stdout a new update token and
+-# all files that have been modified since the update token. Paths must
+-# be relative to the root of the working tree and separated by a single NUL.
+-#
+-# To enable this hook, rename this file to "query-watchman" and set
+-# 'git config core.fsmonitor .git/hooks/query-watchman'
+-#
+-my ($version, $last_update_token) = @ARGV;
+-
+-# Uncomment for debugging
+-# print STDERR "$0 $version $last_update_token\n";
+-
+-# Check the hook interface version
+-if ($version ne 2) {
+-	die "Unsupported query-fsmonitor hook version '$version'.\n" .
+-	    "Falling back to scanning...\n";
+-}
+-
+-my $git_work_tree = get_working_dir();
+-
+-my $retry = 1;
+-
+-my $json_pkg;
+-eval {
+-	require JSON::XS;
+-	$json_pkg = "JSON::XS";
+-	1;
+-} or do {
+-	require JSON::PP;
+-	$json_pkg = "JSON::PP";
+-};
+-
+-launch_watchman();
+-
+-sub launch_watchman {
+-	my $o = watchman_query();
+-	if (is_work_tree_watched($o)) {
+-		output_result($o->{clock}, @{$o->{files}});
+-	}
+-}
+-
+-sub output_result {
+-	my ($clockid, @files) = @_;
+-
+-	# Uncomment for debugging watchman output
+-	# open (my $fh, ">", ".git/watchman-output.out");
+-	# binmode $fh, ":utf8";
+-	# print $fh "$clockid\n@files\n";
+-	# close $fh;
+-
+-	binmode STDOUT, ":utf8";
+-	print $clockid;
+-	print "\0";
+-	local $, = "\0";
+-	print @files;
+-}
+-
+-sub watchman_clock {
+-	my $response = qx/watchman clock "$git_work_tree"/;
+-	die "Failed to get clock id on '$git_work_tree'.\n" .
+-		"Falling back to scanning...\n" if $? != 0;
+-
+-	return $json_pkg->new->utf8->decode($response);
+-}
+-
+-sub watchman_query {
+-	my $pid = open2(\*CHLD_OUT, \*CHLD_IN, 'watchman -j --no-pretty')
+-	or die "open2() failed: $!\n" .
+-	"Falling back to scanning...\n";
+-
+-	# In the query expression below we're asking for names of files that
+-	# changed since $last_update_token but not from the .git folder.
+-	#
+-	# To accomplish this, we're using the "since" generator to use the
+-	# recency index to select candidate nodes and "fields" to limit the
+-	# output to file names only. Then we're using the "expression" term to
+-	# further constrain the results.
+-	my $last_update_line = "";
+-	if (substr($last_update_token, 0, 1) eq "c") {
+-		$last_update_token = "\"$last_update_token\"";
+-		$last_update_line = qq[\n"since": $last_update_token,];
+-	}
+-	my $query = <<"	END";
+-		["query", "$git_work_tree", {$last_update_line
+-			"fields": ["name"],
+-			"expression": ["not", ["dirname", ".git"]]
+-		}]
+-	END
+-
+-	# Uncomment for debugging the watchman query
+-	# open (my $fh, ">", ".git/watchman-query.json");
+-	# print $fh $query;
+-	# close $fh;
+-
+-	print CHLD_IN $query;
+-	close CHLD_IN;
+-	my $response = do {local $/; <CHLD_OUT>};
+-
+-	# Uncomment for debugging the watch response
+-	# open ($fh, ">", ".git/watchman-response.json");
+-	# print $fh $response;
+-	# close $fh;
+-
+-	die "Watchman: command returned no output.\n" .
+-	"Falling back to scanning...\n" if $response eq "";
+-	die "Watchman: command returned invalid output: $response\n" .
+-	"Falling back to scanning...\n" unless $response =~ /^\{/;
+-
+-	return $json_pkg->new->utf8->decode($response);
+-}
+-
+-sub is_work_tree_watched {
+-	my ($output) = @_;
+-	my $error = $output->{error};
+-	if ($retry > 0 and $error and $error =~ m/unable to resolve root .* directory (.*) is not watched/) {
+-		$retry--;
+-		my $response = qx/watchman watch "$git_work_tree"/;
+-		die "Failed to make watchman watch '$git_work_tree'.\n" .
+-		    "Falling back to scanning...\n" if $? != 0;
+-		$output = $json_pkg->new->utf8->decode($response);
+-		$error = $output->{error};
+-		die "Watchman: $error.\n" .
+-		"Falling back to scanning...\n" if $error;
+-
+-		# Uncomment for debugging watchman output
+-		# open (my $fh, ">", ".git/watchman-output.out");
+-		# close $fh;
+-
+-		# Watchman will always return all files on the first query so
+-		# return the fast "everything is dirty" flag to git and do the
+-		# Watchman query just to get it over with now so we won't pay
+-		# the cost in git to look up each individual file.
+-		my $o = watchman_clock();
+-		$error = $output->{error};
+-
+-		die "Watchman: $error.\n" .
+-		"Falling back to scanning...\n" if $error;
+-
+-		output_result($o->{clock}, ("/"));
+-		$last_update_token = $o->{clock};
+-
+-		eval { launch_watchman() };
+-		return 0;
+-	}
+-
+-	die "Watchman: $error.\n" .
+-	"Falling back to scanning...\n" if $error;
+-
+-	return 1;
+-}
+-
+-sub get_working_dir {
+-	my $working_dir;
+-	if ($^O =~ 'msys' || $^O =~ 'cygwin') {
+-		$working_dir = Win32::GetCwd();
+-		$working_dir =~ tr/\\/\//;
+-	} else {
+-		require Cwd;
+-		$working_dir = Cwd::cwd();
+-	}
+-
+-	return $working_dir;
+-}
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/post-update.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/post-update.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/post-update.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/post-update.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,8 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to prepare a packed repository for use over
+-# dumb transports.
+-#
+-# To enable this hook, rename this file to "post-update".
+-
+-exec git update-server-info
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-applypatch.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-applypatch.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-applypatch.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-applypatch.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,14 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to verify what is about to be committed
+-# by applypatch from an e-mail message.
+-#
+-# The hook should exit with non-zero status after issuing an
+-# appropriate message if it wants to stop the commit.
+-#
+-# To enable this hook, rename this file to "pre-applypatch".
+-
+-. git-sh-setup
+-precommit="$(git rev-parse --git-path hooks/pre-commit)"
+-test -x "$precommit" && exec "$precommit" ${1+"$@"}
+-:
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-commit.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-commit.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-commit.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-commit.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,49 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to verify what is about to be committed.
+-# Called by "git commit" with no arguments.  The hook should
+-# exit with non-zero status after issuing an appropriate message if
+-# it wants to stop the commit.
+-#
+-# To enable this hook, rename this file to "pre-commit".
+-
+-if git rev-parse --verify HEAD >/dev/null 2>&1
+-then
+-	against=HEAD
+-else
+-	# Initial commit: diff against an empty tree object
+-	against=$(git hash-object -t tree /dev/null)
+-fi
+-
+-# If you want to allow non-ASCII filenames set this variable to true.
+-allownonascii=$(git config --type=bool hooks.allownonascii)
+-
+-# Redirect output to stderr.
+-exec 1>&2
+-
+-# Cross platform projects tend to avoid non-ASCII filenames; prevent
+-# them from being added to the repository. We exploit the fact that the
+-# printable range starts at the space character and ends with tilde.
+-if [ "$allownonascii" != "true" ] &&
+-	# Note that the use of brackets around a tr range is ok here, (it's
+-	# even required, for portability to Solaris 10's /usr/bin/tr), since
+-	# the square bracket bytes happen to fall in the designated range.
+-	test $(git diff --cached --name-only --diff-filter=A -z $against |
+-	  LC_ALL=C tr -d '[ -~]\0' | wc -c) != 0
+-then
+-	cat <<\EOF
+-Error: Attempt to add a non-ASCII file name.
+-
+-This can cause problems if you want to work with people on other platforms.
+-
+-To be portable it is advisable to rename the file.
+-
+-If you know what you are doing you can disable this check using:
+-
+-  git config hooks.allownonascii true
+-EOF
+-	exit 1
+-fi
+-
+-# If there are whitespace errors, print the offending file names and fail.
+-exec git diff-index --check --cached $against --
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-merge-commit.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-merge-commit.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-merge-commit.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-merge-commit.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,13 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to verify what is about to be committed.
+-# Called by "git merge" with no arguments.  The hook should
+-# exit with non-zero status after issuing an appropriate message to
+-# stderr if it wants to stop the merge commit.
+-#
+-# To enable this hook, rename this file to "pre-merge-commit".
+-
+-. git-sh-setup
+-test -x "$GIT_DIR/hooks/pre-commit" &&
+-        exec "$GIT_DIR/hooks/pre-commit"
+-:
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/prepare-commit-msg.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/prepare-commit-msg.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/prepare-commit-msg.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/prepare-commit-msg.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,42 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to prepare the commit log message.
+-# Called by "git commit" with the name of the file that has the
+-# commit message, followed by the description of the commit
+-# message's source.  The hook's purpose is to edit the commit
+-# message file.  If the hook fails with a non-zero status,
+-# the commit is aborted.
+-#
+-# To enable this hook, rename this file to "prepare-commit-msg".
+-
+-# This hook includes three examples. The first one removes the
+-# "# Please enter the commit message..." help message.
+-#
+-# The second includes the output of "git diff --name-status -r"
+-# into the message, just before the "git status" output.  It is
+-# commented because it doesn't cope with --amend or with squashed
+-# commits.
+-#
+-# The third example adds a Signed-off-by line to the message, that can
+-# still be edited.  This is rarely a good idea.
+-
+-COMMIT_MSG_FILE=$1
+-COMMIT_SOURCE=$2
+-SHA1=$3
+-
+-/usr/bin/perl -i.bak -ne 'print unless(m/^. Please enter the commit message/..m/^#$/)' "$COMMIT_MSG_FILE"
+-
+-# case "$COMMIT_SOURCE,$SHA1" in
+-#  ,|template,)
+-#    /usr/bin/perl -i.bak -pe '
+-#       print "\n" . `git diff --cached --name-status -r`
+-# 	 if /^#/ && $first++ == 0' "$COMMIT_MSG_FILE" ;;
+-#  *) ;;
+-# esac
+-
+-# SOB=$(git var GIT_COMMITTER_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
+-# git interpret-trailers --in-place --trailer "$SOB" "$COMMIT_MSG_FILE"
+-# if test -z "$COMMIT_SOURCE"
+-# then
+-#   /usr/bin/perl -i.bak -pe 'print "\n" if !$first_line++' "$COMMIT_MSG_FILE"
+-# fi
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-push.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-push.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-push.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-push.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,53 +0,0 @@
+-#!/bin/sh
+-
+-# An example hook script to verify what is about to be pushed.  Called by "git
+-# push" after it has checked the remote status, but before anything has been
+-# pushed.  If this script exits with a non-zero status nothing will be pushed.
+-#
+-# This hook is called with the following parameters:
+-#
+-# $1 -- Name of the remote to which the push is being done
+-# $2 -- URL to which the push is being done
+-#
+-# If pushing without using a named remote those arguments will be equal.
+-#
+-# Information about the commits which are being pushed is supplied as lines to
+-# the standard input in the form:
+-#
+-#   <local ref> <local oid> <remote ref> <remote oid>
+-#
+-# This sample shows how to prevent push of commits where the log message starts
+-# with "WIP" (work in progress).
+-
+-remote="$1"
+-url="$2"
+-
+-zero=$(git hash-object --stdin </dev/null | tr '[0-9a-f]' '0')
+-
+-while read local_ref local_oid remote_ref remote_oid
+-do
+-	if test "$local_oid" = "$zero"
+-	then
+-		# Handle delete
+-		:
+-	else
+-		if test "$remote_oid" = "$zero"
+-		then
+-			# New branch, examine all commits
+-			range="$local_oid"
+-		else
+-			# Update to existing branch, examine new commits
+-			range="$remote_oid..$local_oid"
+-		fi
+-
+-		# Check for WIP commit
+-		commit=$(git rev-list -n 1 --grep '^WIP' "$range")
+-		if test -n "$commit"
+-		then
+-			echo >&2 "Found WIP commit in $local_ref, not pushing"
+-			exit 1
+-		fi
+-	fi
+-done
+-
+-exit 0
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-rebase.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-rebase.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-rebase.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-rebase.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,169 +0,0 @@
+-#!/bin/sh
+-#
+-# Copyright (c) 2006, 2008 Junio C Hamano
+-#
+-# The "pre-rebase" hook is run just before "git rebase" starts doing
+-# its job, and can prevent the command from running by exiting with
+-# non-zero status.
+-#
+-# The hook is called with the following parameters:
+-#
+-# $1 -- the upstream the series was forked from.
+-# $2 -- the branch being rebased (or empty when rebasing the current branch).
+-#
+-# This sample shows how to prevent topic branches that are already
+-# merged to 'next' branch from getting rebased, because allowing it
+-# would result in rebasing already published history.
+-
+-publish=next
+-basebranch="$1"
+-if test "$#" = 2
+-then
+-	topic="refs/heads/$2"
+-else
+-	topic=`git symbolic-ref HEAD` ||
+-	exit 0 ;# we do not interrupt rebasing detached HEAD
+-fi
+-
+-case "$topic" in
+-refs/heads/??/*)
+-	;;
+-*)
+-	exit 0 ;# we do not interrupt others.
+-	;;
+-esac
+-
+-# Now we are dealing with a topic branch being rebased
+-# on top of master.  Is it OK to rebase it?
+-
+-# Does the topic really exist?
+-git show-ref -q "$topic" || {
+-	echo >&2 "No such branch $topic"
+-	exit 1
+-}
+-
+-# Is topic fully merged to master?
+-not_in_master=`git rev-list --pretty=oneline ^master "$topic"`
+-if test -z "$not_in_master"
+-then
+-	echo >&2 "$topic is fully merged to master; better remove it."
+-	exit 1 ;# we could allow it, but there is no point.
+-fi
+-
+-# Is topic ever merged to next?  If so you should not be rebasing it.
+-only_next_1=`git rev-list ^master "^$topic" ${publish} | sort`
+-only_next_2=`git rev-list ^master           ${publish} | sort`
+-if test "$only_next_1" = "$only_next_2"
+-then
+-	not_in_topic=`git rev-list "^$topic" master`
+-	if test -z "$not_in_topic"
+-	then
+-		echo >&2 "$topic is already up to date with master"
+-		exit 1 ;# we could allow it, but there is no point.
+-	else
+-		exit 0
+-	fi
+-else
+-	not_in_next=`git rev-list --pretty=oneline ^${publish} "$topic"`
+-	/usr/bin/perl -e '
+-		my $topic = $ARGV[0];
+-		my $msg = "* $topic has commits already merged to public branch:\n";
+-		my (%not_in_next) = map {
+-			/^([0-9a-f]+) /;
+-			($1 => 1);
+-		} split(/\n/, $ARGV[1]);
+-		for my $elem (map {
+-				/^([0-9a-f]+) (.*)$/;
+-				[$1 => $2];
+-			} split(/\n/, $ARGV[2])) {
+-			if (!exists $not_in_next{$elem->[0]}) {
+-				if ($msg) {
+-					print STDERR $msg;
+-					undef $msg;
+-				}
+-				print STDERR " $elem->[1]\n";
+-			}
+-		}
+-	' "$topic" "$not_in_next" "$not_in_master"
+-	exit 1
+-fi
+-
+-<<\DOC_END
+-
+-This sample hook safeguards topic branches that have been
+-published from being rewound.
+-
+-The workflow assumed here is:
+-
+- * Once a topic branch forks from "master", "master" is never
+-   merged into it again (either directly or indirectly).
+-
+- * Once a topic branch is fully cooked and merged into "master",
+-   it is deleted.  If you need to build on top of it to correct
+-   earlier mistakes, a new topic branch is created by forking at
+-   the tip of the "master".  This is not strictly necessary, but
+-   it makes it easier to keep your history simple.
+-
+- * Whenever you need to test or publish your changes to topic
+-   branches, merge them into "next" branch.
+-
+-The script, being an example, hardcodes the publish branch name
+-to be "next", but it is trivial to make it configurable via
+-$GIT_DIR/config mechanism.
+-
+-With this workflow, you would want to know:
+-
+-(1) ... if a topic branch has ever been merged to "next".  Young
+-    topic branches can have stupid mistakes you would rather
+-    clean up before publishing, and things that have not been
+-    merged into other branches can be easily rebased without
+-    affecting other people.  But once it is published, you would
+-    not want to rewind it.
+-
+-(2) ... if a topic branch has been fully merged to "master".
+-    Then you can delete it.  More importantly, you should not
+-    build on top of it -- other people may already want to
+-    change things related to the topic as patches against your
+-    "master", so if you need further changes, it is better to
+-    fork the topic (perhaps with the same name) afresh from the
+-    tip of "master".
+-
+-Let's look at this example:
+-
+-		   o---o---o---o---o---o---o---o---o---o "next"
+-		  /       /           /           /
+-		 /   a---a---b A     /           /
+-		/   /               /           /
+-	       /   /   c---c---c---c B         /
+-	      /   /   /             \         /
+-	     /   /   /   b---b C     \       /
+-	    /   /   /   /             \     /
+-    ---o---o---o---o---o---o---o---o---o---o---o "master"
+-
+-
+-A, B and C are topic branches.
+-
+- * A has one fix since it was merged up to "next".
+-
+- * B has finished.  It has been fully merged up to "master" and "next",
+-   and is ready to be deleted.
+-
+- * C has not merged to "next" at all.
+-
+-We would want to allow C to be rebased, refuse A, and encourage
+-B to be deleted.
+-
+-To compute (1):
+-
+-	git rev-list ^master ^topic next
+-	git rev-list ^master        next
+-
+-	if these match, topic has not merged in next at all.
+-
+-To compute (2):
+-
+-	git rev-list master..topic
+-
+-	if this is empty, it is fully merged to "master".
+-
+-DOC_END
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/pre-receive.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-receive.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/pre-receive.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/pre-receive.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,24 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to make use of push options.
+-# The example simply echoes all push options that start with 'echoback='
+-# and rejects all pushes when the "reject" push option is used.
+-#
+-# To enable this hook, rename this file to "pre-receive".
+-
+-if test -n "$GIT_PUSH_OPTION_COUNT"
+-then
+-	i=0
+-	while test "$i" -lt "$GIT_PUSH_OPTION_COUNT"
+-	do
+-		eval "value=\$GIT_PUSH_OPTION_$i"
+-		case "$value" in
+-		echoback=*)
+-			echo "echo from the pre-receive-hook: ${value#*=}" >&2
+-			;;
+-		reject)
+-			exit 1
+-		esac
+-		i=$((i + 1))
+-	done
+-fi
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/push-to-checkout.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/push-to-checkout.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/push-to-checkout.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/push-to-checkout.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,78 +0,0 @@
+-#!/bin/sh
+-
+-# An example hook script to update a checked-out tree on a git push.
+-#
+-# This hook is invoked by git-receive-pack(1) when it reacts to git
+-# push and updates reference(s) in its repository, and when the push
+-# tries to update the branch that is currently checked out and the
+-# receive.denyCurrentBranch configuration variable is set to
+-# updateInstead.
+-#
+-# By default, such a push is refused if the working tree and the index
+-# of the remote repository has any difference from the currently
+-# checked out commit; when both the working tree and the index match
+-# the current commit, they are updated to match the newly pushed tip
+-# of the branch. This hook is to be used to override the default
+-# behaviour; however the code below reimplements the default behaviour
+-# as a starting point for convenient modification.
+-#
+-# The hook receives the commit with which the tip of the current
+-# branch is going to be updated:
+-commit=$1
+-
+-# It can exit with a non-zero status to refuse the push (when it does
+-# so, it must not modify the index or the working tree).
+-die () {
+-	echo >&2 "$*"
+-	exit 1
+-}
+-
+-# Or it can make any necessary changes to the working tree and to the
+-# index to bring them to the desired state when the tip of the current
+-# branch is updated to the new commit, and exit with a zero status.
+-#
+-# For example, the hook can simply run git read-tree -u -m HEAD "$1"
+-# in order to emulate git fetch that is run in the reverse direction
+-# with git push, as the two-tree form of git read-tree -u -m is
+-# essentially the same as git switch or git checkout that switches
+-# branches while keeping the local changes in the working tree that do
+-# not interfere with the difference between the branches.
+-
+-# The below is a more-or-less exact translation to shell of the C code
+-# for the default behaviour for git's push-to-checkout hook defined in
+-# the push_to_deploy() function in builtin/receive-pack.c.
+-#
+-# Note that the hook will be executed from the repository directory,
+-# not from the working tree, so if you want to perform operations on
+-# the working tree, you will have to adapt your code accordingly, e.g.
+-# by adding "cd .." or using relative paths.
+-
+-if ! git update-index -q --ignore-submodules --refresh
+-then
+-	die "Up-to-date check failed"
+-fi
+-
+-if ! git diff-files --quiet --ignore-submodules --
+-then
+-	die "Working directory has unstaged changes"
+-fi
+-
+-# This is a rough translation of:
+-#
+-#   head_has_history() ? "HEAD" : EMPTY_TREE_SHA1_HEX
+-if git cat-file -e HEAD 2>/dev/null
+-then
+-	head=HEAD
+-else
+-	head=$(git hash-object -t tree --stdin </dev/null)
+-fi
+-
+-if ! git diff-index --quiet --cached --ignore-submodules $head --
+-then
+-	die "Working directory has staged changes"
+-fi
+-
+-if ! git read-tree -u -m "$commit"
+-then
+-	die "Could not update working tree to new HEAD"
+-fi
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/sendemail-validate.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/sendemail-validate.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/sendemail-validate.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/sendemail-validate.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,77 +0,0 @@
+-#!/bin/sh
+-
+-# An example hook script to validate a patch (and/or patch series) before
+-# sending it via email.
+-#
+-# The hook should exit with non-zero status after issuing an appropriate
+-# message if it wants to prevent the email(s) from being sent.
+-#
+-# To enable this hook, rename this file to "sendemail-validate".
+-#
+-# By default, it will only check that the patch(es) can be applied on top of
+-# the default upstream branch without conflicts in a secondary worktree. After
+-# validation (successful or not) of the last patch of a series, the worktree
+-# will be deleted.
+-#
+-# The following config variables can be set to change the default remote and
+-# remote ref that are used to apply the patches against:
+-#
+-#   sendemail.validateRemote (default: origin)
+-#   sendemail.validateRemoteRef (default: HEAD)
+-#
+-# Replace the TODO placeholders with appropriate checks according to your
+-# needs.
+-
+-validate_cover_letter () {
+-	file="$1"
+-	# TODO: Replace with appropriate checks (e.g. spell checking).
+-	true
+-}
+-
+-validate_patch () {
+-	file="$1"
+-	# Ensure that the patch applies without conflicts.
+-	git am -3 "$file" || return
+-	# TODO: Replace with appropriate checks for this patch
+-	# (e.g. checkpatch.pl).
+-	true
+-}
+-
+-validate_series () {
+-	# TODO: Replace with appropriate checks for the whole series
+-	# (e.g. quick build, coding style checks, etc.).
+-	true
+-}
+-
+-# main -------------------------------------------------------------------------
+-
+-if test "$GIT_SENDEMAIL_FILE_COUNTER" = 1
+-then
+-	remote=$(git config --default origin --get sendemail.validateRemote) &&
+-	ref=$(git config --default HEAD --get sendemail.validateRemoteRef) &&
+-	worktree=$(mktemp --tmpdir -d sendemail-validate.XXXXXXX) &&
+-	git worktree add -fd --checkout "$worktree" "refs/remotes/$remote/$ref" &&
+-	git config --replace-all sendemail.validateWorktree "$worktree"
+-else
+-	worktree=$(git config --get sendemail.validateWorktree)
+-fi || {
+-	echo "sendemail-validate: error: failed to prepare worktree" >&2
+-	exit 1
+-}
+-
+-unset GIT_DIR GIT_WORK_TREE
+-cd "$worktree" &&
+-
+-if grep -q "^diff --git " "$1"
+-then
+-	validate_patch "$1"
+-else
+-	validate_cover_letter "$1"
+-fi &&
+-
+-if test "$GIT_SENDEMAIL_FILE_COUNTER" = "$GIT_SENDEMAIL_FILE_TOTAL"
+-then
+-	git config --unset-all sendemail.validateWorktree &&
+-	trap 'git worktree remove -ff "$worktree"' EXIT &&
+-	validate_series
+-fi
+diff -ruN OS_Lab-P/nachos-project-master/.git/hooks/update.sample OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/update.sample
+--- OS_Lab-P/nachos-project-master/.git/hooks/update.sample	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/hooks/update.sample	1970-01-01 05:30:00.000000000 +0530
+@@ -1,128 +0,0 @@
+-#!/bin/sh
+-#
+-# An example hook script to block unannotated tags from entering.
+-# Called by "git receive-pack" with arguments: refname sha1-old sha1-new
+-#
+-# To enable this hook, rename this file to "update".
+-#
+-# Config
+-# ------
+-# hooks.allowunannotated
+-#   This boolean sets whether unannotated tags will be allowed into the
+-#   repository.  By default they won't be.
+-# hooks.allowdeletetag
+-#   This boolean sets whether deleting tags will be allowed in the
+-#   repository.  By default they won't be.
+-# hooks.allowmodifytag
+-#   This boolean sets whether a tag may be modified after creation. By default
+-#   it won't be.
+-# hooks.allowdeletebranch
+-#   This boolean sets whether deleting branches will be allowed in the
+-#   repository.  By default they won't be.
+-# hooks.denycreatebranch
+-#   This boolean sets whether remotely creating branches will be denied
+-#   in the repository.  By default this is allowed.
+-#
+-
+-# --- Command line
+-refname="$1"
+-oldrev="$2"
+-newrev="$3"
+-
+-# --- Safety check
+-if [ -z "$GIT_DIR" ]; then
+-	echo "Don't run this script from the command line." >&2
+-	echo " (if you want, you could supply GIT_DIR then run" >&2
+-	echo "  $0 <ref> <oldrev> <newrev>)" >&2
+-	exit 1
+-fi
+-
+-if [ -z "$refname" -o -z "$oldrev" -o -z "$newrev" ]; then
+-	echo "usage: $0 <ref> <oldrev> <newrev>" >&2
+-	exit 1
+-fi
+-
+-# --- Config
+-allowunannotated=$(git config --type=bool hooks.allowunannotated)
+-allowdeletebranch=$(git config --type=bool hooks.allowdeletebranch)
+-denycreatebranch=$(git config --type=bool hooks.denycreatebranch)
+-allowdeletetag=$(git config --type=bool hooks.allowdeletetag)
+-allowmodifytag=$(git config --type=bool hooks.allowmodifytag)
+-
+-# check for no description
+-projectdesc=$(sed -e '1q' "$GIT_DIR/description")
+-case "$projectdesc" in
+-"Unnamed repository"* | "")
+-	echo "*** Project description file hasn't been set" >&2
+-	exit 1
+-	;;
+-esac
+-
+-# --- Check types
+-# if $newrev is 0000...0000, it's a commit to delete a ref.
+-zero=$(git hash-object --stdin </dev/null | tr '[0-9a-f]' '0')
+-if [ "$newrev" = "$zero" ]; then
+-	newrev_type=delete
+-else
+-	newrev_type=$(git cat-file -t $newrev)
+-fi
+-
+-case "$refname","$newrev_type" in
+-	refs/tags/*,commit)
+-		# un-annotated tag
+-		short_refname=${refname##refs/tags/}
+-		if [ "$allowunannotated" != "true" ]; then
+-			echo "*** The un-annotated tag, $short_refname, is not allowed in this repository" >&2
+-			echo "*** Use 'git tag [ -a | -s ]' for tags you want to propagate." >&2
+-			exit 1
+-		fi
+-		;;
+-	refs/tags/*,delete)
+-		# delete tag
+-		if [ "$allowdeletetag" != "true" ]; then
+-			echo "*** Deleting a tag is not allowed in this repository" >&2
+-			exit 1
+-		fi
+-		;;
+-	refs/tags/*,tag)
+-		# annotated tag
+-		if [ "$allowmodifytag" != "true" ] && git rev-parse $refname > /dev/null 2>&1
+-		then
+-			echo "*** Tag '$refname' already exists." >&2
+-			echo "*** Modifying a tag is not allowed in this repository." >&2
+-			exit 1
+-		fi
+-		;;
+-	refs/heads/*,commit)
+-		# branch
+-		if [ "$oldrev" = "$zero" -a "$denycreatebranch" = "true" ]; then
+-			echo "*** Creating a branch is not allowed in this repository" >&2
+-			exit 1
+-		fi
+-		;;
+-	refs/heads/*,delete)
+-		# delete branch
+-		if [ "$allowdeletebranch" != "true" ]; then
+-			echo "*** Deleting a branch is not allowed in this repository" >&2
+-			exit 1
+-		fi
+-		;;
+-	refs/remotes/*,commit)
+-		# tracking branch
+-		;;
+-	refs/remotes/*,delete)
+-		# delete tracking branch
+-		if [ "$allowdeletebranch" != "true" ]; then
+-			echo "*** Deleting a tracking branch is not allowed in this repository" >&2
+-			exit 1
+-		fi
+-		;;
+-	*)
+-		# Anything else (is there anything else?)
+-		echo "*** Update hook: unknown type of update to ref $refname of type $newrev_type" >&2
+-		exit 1
+-		;;
+-esac
+-
+-# --- Finished
+-exit 0
+Binary files OS_Lab-P/nachos-project-master/.git/index and OS_Lab-/oslab_Sleep/nachos-project-master/.git/index differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/info/exclude OS_Lab-/oslab_Sleep/nachos-project-master/.git/info/exclude
+--- OS_Lab-P/nachos-project-master/.git/info/exclude	2026-02-04 16:27:06.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/info/exclude	1970-01-01 05:30:00.000000000 +0530
+@@ -1,6 +0,0 @@
+-# git ls-files --others --exclude-from=.git/info/exclude
+-# Lines that start with '#' are comments.
+-# For a project mostly in C, the following would be a good set of
+-# exclude patterns (uncomment them if you want to use them):
+-# *.[oa]
+-# *~
+diff -ruN OS_Lab-P/nachos-project-master/.git/logs/HEAD OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/HEAD
+--- OS_Lab-P/nachos-project-master/.git/logs/HEAD	2026-02-25 17:28:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/HEAD	1970-01-01 05:30:00.000000000 +0530
+@@ -1,17 +0,0 @@
+-0000000000000000000000000000000000000000 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1770202817 +0530	commit (initial): Initial code
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 0000000000000000000000000000000000000000 Mounika <cs23b027@iittp.ac.in> 1770202828 +0530	Branch: renamed refs/heads/master to refs/heads/main
+-0000000000000000000000000000000000000000 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1770202828 +0530	Branch: renamed refs/heads/master to refs/heads/main
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 0000000000000000000000000000000000000000 Mounika <cs23b027@iittp.ac.in> 1770202956 +0530	Branch: renamed refs/heads/main to refs/heads/main
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1770202956 +0530	Branch: renamed refs/heads/main to refs/heads/main
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1770203189 +0530	checkout: moving from main to lab1
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 0000000000000000000000000000000000000000 Mounika <cs23b027@iittp.ac.in> 1771303056 +0530	Branch: renamed refs/heads/lab1 to refs/heads/main
+-0000000000000000000000000000000000000000 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1771303056 +0530	Branch: renamed refs/heads/lab1 to refs/heads/main
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 203f45807fdd98dfd5cc0aa49fd41ebbdb4c4498 Mounika <cs23b027@iittp.ac.in> 1771303955 +0530	commit: Completed Implementation of Abs
+-203f45807fdd98dfd5cc0aa49fd41ebbdb4c4498 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 Mounika <cs23b027@iittp.ac.in> 1771304996 +0530	commit: Implemented context switching
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 Mounika <cs23b027@iittp.ac.in> 1771331511 +0530	checkout: moving from main to priority_sch
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 178217477e9efc435cdb9ecf9365d447c6c9c01d Mounika <cs23b027@iittp.ac.in> 1771332332 +0530	commit: priority scheduler Implmented
+-178217477e9efc435cdb9ecf9365d447c6c9c01d 178217477e9efc435cdb9ecf9365d447c6c9c01d Mounika <cs23b027@iittp.ac.in> 1772011489 +0530	checkout: moving from priority_sch to sleep_impl
+-178217477e9efc435cdb9ecf9365d447c6c9c01d db6b8e91fac0374943ea75cf9e1bd47dd4d07566 Mounika <cs23b027@iittp.ac.in> 1772011786 +0530	checkout: moving from sleep_impl to main
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 MANDADI-PRANATHI <cs23b030@iittp.ac.in> 1772012818 +0530	checkout: moving from main to sleep_i
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 MANDADI-PRANATHI <cs23b030@iittp.ac.in> 1772013520 +0530	checkout: moving from sleep_i to main
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 6b559635af7b940deb9b2d774452a876166bb200 MANDADI-PRANATHI <cs23b030@iittp.ac.in> 1772020712 +0530	commit: priority_scheduler implemented
+diff -ruN OS_Lab-P/nachos-project-master/.git/logs/refs/heads/main OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/main
+--- OS_Lab-P/nachos-project-master/.git/logs/refs/heads/main	2026-02-25 17:28:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/main	1970-01-01 05:30:00.000000000 +0530
+@@ -1,5 +0,0 @@
+-0000000000000000000000000000000000000000 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1770203189 +0530	branch: Created from HEAD
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 d7bca5fcaeb70872b48c2193edcb49fdbf01be05 Mounika <cs23b027@iittp.ac.in> 1771303056 +0530	Branch: renamed refs/heads/lab1 to refs/heads/main
+-d7bca5fcaeb70872b48c2193edcb49fdbf01be05 203f45807fdd98dfd5cc0aa49fd41ebbdb4c4498 Mounika <cs23b027@iittp.ac.in> 1771303955 +0530	commit: Completed Implementation of Abs
+-203f45807fdd98dfd5cc0aa49fd41ebbdb4c4498 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 Mounika <cs23b027@iittp.ac.in> 1771304996 +0530	commit: Implemented context switching
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 6b559635af7b940deb9b2d774452a876166bb200 MANDADI-PRANATHI <cs23b030@iittp.ac.in> 1772020712 +0530	commit: priority_scheduler implemented
+diff -ruN OS_Lab-P/nachos-project-master/.git/logs/refs/heads/priority_sch OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/priority_sch
+--- OS_Lab-P/nachos-project-master/.git/logs/refs/heads/priority_sch	2026-02-17 18:15:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/priority_sch	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-0000000000000000000000000000000000000000 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 Mounika <cs23b027@iittp.ac.in> 1771331511 +0530	branch: Created from HEAD
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566 178217477e9efc435cdb9ecf9365d447c6c9c01d Mounika <cs23b027@iittp.ac.in> 1771332332 +0530	commit: priority scheduler Implmented
+diff -ruN OS_Lab-P/nachos-project-master/.git/logs/refs/heads/sleep_i OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/sleep_i
+--- OS_Lab-P/nachos-project-master/.git/logs/refs/heads/sleep_i	2026-02-25 15:16:58.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/sleep_i	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-0000000000000000000000000000000000000000 db6b8e91fac0374943ea75cf9e1bd47dd4d07566 MANDADI-PRANATHI <cs23b030@iittp.ac.in> 1772012818 +0530	branch: Created from HEAD
+diff -ruN OS_Lab-P/nachos-project-master/.git/logs/refs/heads/sleep_impl OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/sleep_impl
+--- OS_Lab-P/nachos-project-master/.git/logs/refs/heads/sleep_impl	2026-02-25 14:54:49.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/logs/refs/heads/sleep_impl	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-0000000000000000000000000000000000000000 178217477e9efc435cdb9ecf9365d447c6c9c01d Mounika <cs23b027@iittp.ac.in> 1772011489 +0530	branch: Created from HEAD
+Binary files OS_Lab-P/nachos-project-master/.git/objects/00/02d39943f1b7f77b3dd6c9aa9f1b099267e092 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/00/02d39943f1b7f77b3dd6c9aa9f1b099267e092 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/05/703c2dac9d1ab07d7cef0379b315798d18049c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/05/703c2dac9d1ab07d7cef0379b315798d18049c differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/08/65b05a09e2f6970fed1795408e7dbcee7fa2c7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/08/65b05a09e2f6970fed1795408e7dbcee7fa2c7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/08/92ced1a6ff14dcfc7643dc1934f91a2154ea91 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/08/92ced1a6ff14dcfc7643dc1934f91a2154ea91 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/09/52e67ea8140ce43e0da1d3f7ef797d58fcb16f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/09/52e67ea8140ce43e0da1d3f7ef797d58fcb16f differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/0a/11bb144dbc53712f44e8d51e0b269b3ca66921 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0a/11bb144dbc53712f44e8d51e0b269b3ca66921
+--- OS_Lab-P/nachos-project-master/.git/objects/0a/11bb144dbc53712f44e8d51e0b269b3ca66921	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0a/11bb144dbc53712f44e8d51e0b269b3ca66921	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xUéΩj√@Ñ›F†wÏ¬?õ»Ö
+-„"$ÖÀ@ ¨NkÎ˝òªBòº{ÓdRdã-fwfæ∆¯U]œˆG˘écTdÃNï6/_⁄ﬁ„¸5êÖ¯È	C«“q@ZHaõ=–N8\H1nqó#ˆeQÌîÈ[∆¸/æõg=`Iª’èÙú&+Åco'ºµÌÍuãj}|„áwKÅcn3Ãôå$/π—˙¿hXQy¬˙|«†'&òíHΩxK¢3È¯ÃõËrÎø∆jãCn¸)ã_8V
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/0c/36c5fb486bed53fa292f5bd317123e2fef1226 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0c/36c5fb486bed53fa292f5bd317123e2fef1226 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/0c/8f0029b90f16f92c1f2d8c23c215347ca9cc31 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0c/8f0029b90f16f92c1f2d8c23c215347ca9cc31
+--- OS_Lab-P/nachos-project-master/.git/objects/0c/8f0029b90f16f92c1f2d8c23c215347ca9cc31	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0c/8f0029b90f16f92c1f2d8c23c215347ca9cc31	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xMéœN√0∆πíß¯T.ÌÑ:©R—¥¡p@à!/MD˛Lâ´	°Ω˚íÆ|∞e˚˚~ˆ¡Ü∫ÕÊfΩB‚¯eB+V∑{„éV·√…ÅX%∆I+÷*"'§ﬂƒ I≤∆≥äﬂ$N!˛§6
+-‰y ñ!Ääv≤&FT4îG„GêÚôLÄ·´o-ƒùÒ“NÉBµ8[]	©)Çﬁª˛·s'ä¡ëÒuÉ?ÅØÖ±üôuu≠∞ è¨∑®ü–ı}≥˝U≥õÂo˘âEM˜(›À‰ÍfŸ˛áQûù≈⁄Ú\Ù
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/0d/858793c3b23e3c8c0cbdc4d6506fa930272a87 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0d/858793c3b23e3c8c0cbdc4d6506fa930272a87 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/0e/a90a566b7d310fa4f28d85c9454c3c5e0c6f09 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0e/a90a566b7d310fa4f28d85c9454c3c5e0c6f09 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/0f/88fb5c577f5bb3a587f61d4706e7cb0314e86a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/0f/88fb5c577f5bb3a587f61d4706e7cb0314e86a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/10/3db17dba5576a923d8770a648a83029f0c46ef and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/10/3db17dba5576a923d8770a648a83029f0c46ef differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/15/b6077fb9bea13cc3040fd4c41e95c5aae1591f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/15/b6077fb9bea13cc3040fd4c41e95c5aae1591f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/16/2661c6b4301a22ff87637e675daa11c5062a8a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/16/2661c6b4301a22ff87637e675daa11c5062a8a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/16/78b2dfb35cc3867062d91dee444464409a5eb0 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/16/78b2dfb35cc3867062d91dee444464409a5eb0 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/16/9c78ddb90bca7b090ea56defbe76fe76257044 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/16/9c78ddb90bca7b090ea56defbe76fe76257044 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/17/1be8b6a52ce904139467ec1cb2baf82d678cc9 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/17/1be8b6a52ce904139467ec1cb2baf82d678cc9 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/17/8217477e9efc435cdb9ecf9365d447c6c9c01d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/17/8217477e9efc435cdb9ecf9365d447c6c9c01d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/19/c3b5fabcece3c9ea020fcb1e86ac59b7a71374 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/19/c3b5fabcece3c9ea020fcb1e86ac59b7a71374 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1a/6a1970a887fa68d69487b15f92e4f95b5aef25 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1a/6a1970a887fa68d69487b15f92e4f95b5aef25 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1b/13aeb1e24ea77b89a4b0182d22a9c0d3f79fd5 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1b/13aeb1e24ea77b89a4b0182d22a9c0d3f79fd5 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1c/dbe1bc7458b152633bfcbe500c6e951200ec84 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1c/dbe1bc7458b152633bfcbe500c6e951200ec84 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1d/342b7092a5875dfa7a2912993849bb2bf2495a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1d/342b7092a5875dfa7a2912993849bb2bf2495a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1d/5291642e4f711ce96366df2a96d37180be342f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1d/5291642e4f711ce96366df2a96d37180be342f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/1d/9b7cb1980dc3422fd589b002894134ba96307c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/1d/9b7cb1980dc3422fd589b002894134ba96307c differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/20/3f45807fdd98dfd5cc0aa49fd41ebbdb4c4498 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/20/3f45807fdd98dfd5cc0aa49fd41ebbdb4c4498
+--- OS_Lab-P/nachos-project-master/.git/objects/20/3f45807fdd98dfd5cc0aa49fd41ebbdb4c4498	2026-02-17 10:22:35.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/20/3f45807fdd98dfd5cc0aa49fd41ebbdb4c4498	1970-01-01 05:30:00.000000000 +0530
+@@ -1,3 +0,0 @@
+-xïŒKj1Ä·Æ}
+-ÌA~çm°•´.rKñâif<Lî˚˜qÉÓ˛Õœu
+-.‡ã",ñπŸ¢MK»-ZdrÖ{lÃ›◊%ß`ˆz»¶–qçù´P¬úÖÃŒ/ç)îﬁ®£%¡hÍSoÛÄÎ|n„´¬ôŒ∫Ù6ÜÍ~™|€lJ÷£/1¬+FèÜˇ|*ˇ?Õ«\˜ª®4¯¸çıá[uÃfáwzòokíK/
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/20/edd33a84d0d9a46503b82902c9a3f9da3ea323 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/20/edd33a84d0d9a46503b82902c9a3f9da3ea323 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/23/b2f464a24193645ee58e2ae99c07125ad5bfc1 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/23/b2f464a24193645ee58e2ae99c07125ad5bfc1 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/24/274216c16365ce08d70d21e999c525e4ec1a44 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/24/274216c16365ce08d70d21e999c525e4ec1a44 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/24/510fed3eac40442a0c1ccc51f61beab8918696 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/24/510fed3eac40442a0c1ccc51f61beab8918696 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/27/a61ac4dcb0eac9e18613654d0bf01dd8c4c7fd and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/27/a61ac4dcb0eac9e18613654d0bf01dd8c4c7fd differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/27/b684eb7b7ed265963718bfcc8750eba04d5c7d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/27/b684eb7b7ed265963718bfcc8750eba04d5c7d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/2d/0e84c42f0518a44496417d710406091c08e793 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/2d/0e84c42f0518a44496417d710406091c08e793 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/2d/9f53e9ae97fc827d631a92612353042034ec57 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/2d/9f53e9ae97fc827d631a92612353042034ec57 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/2f/acb40bb29142d0f57b961a56176ccf026364bb OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/2f/acb40bb29142d0f57b961a56176ccf026364bb
+--- OS_Lab-P/nachos-project-master/.git/objects/2f/acb40bb29142d0f57b961a56176ccf026364bb	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/2f/acb40bb29142d0f57b961a56176ccf026364bb	1970-01-01 05:30:00.000000000 +0530
+@@ -1,3 +0,0 @@
+-xeêÕj√0Ñ{÷SÍ≈	éÉÈ•°‰‘(¯–K!( ⁄’èëdB(y˜J±M€TáE,3ÛÌÓQª#ûûw€5"Öxdƒ–;OïdX£Qf–Ñ¡ªŒÉËn*ú{ä=y§ÇWO"R≥¯JºÀ‰Ï¨–ó…@
+-≠sﬁŸ˘œP•ﬂñ±Ge•OûDYPıú)aÑ≤≈
+-_ÈÂF{£îˆ˜∏ÇÁ±ùó®W/ì•EÒÀ≤«¶^“r‚õOôMLµ+¯›ÙhÖ“t˙∞|Œ OqÙıî~Ω1Úí?ÏY<Ì¸Ø˝8è;Éa¡]Ÿ7[ù|\
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/31/5e1a607e19d9fd8b333f71c1c2241cae5e259e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/31/5e1a607e19d9fd8b333f71c1c2241cae5e259e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/39/f6ea7695131f689074781eeaa5c592bcb8c9b3 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/39/f6ea7695131f689074781eeaa5c592bcb8c9b3 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3a/318680239c4dd8244ec6004c6ffa90f59ecfe5 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3a/318680239c4dd8244ec6004c6ffa90f59ecfe5 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3a/9a016621fc3ea810bc1b1bbb176fd262f189ed and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3a/9a016621fc3ea810bc1b1bbb176fd262f189ed differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3a/d254c2df0a9e3554be70e4c8f325710c37e0cf and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3a/d254c2df0a9e3554be70e4c8f325710c37e0cf differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3a/d662b6a4d5fe79608bc5858df10fc189753c27 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3a/d662b6a4d5fe79608bc5858df10fc189753c27 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3a/edf18451018a09f019aeaf5ec90f47998ab438 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3a/edf18451018a09f019aeaf5ec90f47998ab438 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3b/0c89f8d9fb43e837db0e1ddfb8b674584fad26 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3b/0c89f8d9fb43e837db0e1ddfb8b674584fad26 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3c/67d5680685f27ed9a5995df6bede035f210435 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3c/67d5680685f27ed9a5995df6bede035f210435 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3c/e9553ff48c6dfb216d4e9b392520d392763cf8 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3c/e9553ff48c6dfb216d4e9b392520d392763cf8 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3d/ef870cfca092e65f8c12074e17435a7a380cb5 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3d/ef870cfca092e65f8c12074e17435a7a380cb5 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3e/9af4e11713e6b39c731fd9db484da30405205f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3e/9af4e11713e6b39c731fd9db484da30405205f differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/3f/5cfbc9072cb947b59597f4e9cda281904a7ebe OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3f/5cfbc9072cb947b59597f4e9cda281904a7ebe
+--- OS_Lab-P/nachos-project-master/.git/objects/3f/5cfbc9072cb947b59597f4e9cda281904a7ebe	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3f/5cfbc9072cb947b59597f4e9cda281904a7ebe	1970-01-01 05:30:00.000000000 +0530
+@@ -1,5 +0,0 @@
+-x≠WQo§6Ó3øbéT«ùT≤,ŸkUEë⁄◊JUsR_VäÃ.V¿P€\6ß™øΩc	 ∆$õÏ>${æô˘∆Ûç…™&ÉdΩé~8˚∞»∏XdLïûB!z^^@ﬁ∏–®¥W≥[zu~æ»:^Á›~!X^6
+-¬=î¨“ÓUÉp£ÓUŒ™ Ûêå¿è‚ƒá¡â(∫˙Ü7¥c'±ÖkÒ9‰≠;.v¸ly$‘“û):UPKÛ;Zx,“&åút≈—jΩ˙í\¨æôÏ&|4}˝Á#—ùı}p∫>Ò—–Ì√éc©põÿ¬õ?GÎDO	Èygp!+‡
+-ò(¿h®N"Ë°Èt€ijUWCõ^ÕÊëóL>i˘´C≤ùÇ!)Ñ¶Â%ÅóFÈßﬁ»‚–ﬂ†VoÅsÅ≈È≈,Cdaƒó#∏\¯m!∫™öÍ·µñ§ÅP°ÿÈpü#
+-‚4ı©0“ö6∞@Ån@ÈÇJ2T¬,¯?~*MÒ¬‹Ó˚¨óÔ(çÍj	¡fÎœÙ∏ÒÄ~NÓ∏Ï˜çí˝Z˛!SÓa¬TŒ˘îá$ŒÿˆGÒ¸7NéXA)ƒ0/åYóe™FÍâÛ ";Éê¬”ÇÅÍ©áx∂Óœ{H	=1—Õx˚$¬∑f±!ÀÅòlVN?å≤|[◊ƒ¿§d˜ø8˝P0Ôu$¨Ó–©œê§	®páíûÙ¢†<ç^EÀ%|‚"Ø:≈ø·Áü†≠ê)R/yl«∏K-Õy_ÍßçhïÌ«ÍoŸêxpAÌN<ˆÆÓX'ÍπÓpwlâU;È1¬W(≠lví’p«I[´o$hv÷òÆœï-- Aí»µ?Ñ˘öKdo∂º¬âÁ‡7˚ÏÎ-£≈b<lñÚ#‡ïXÀÚsΩ◊Ø≈ıÃ•¬-¯£°Á’∑ó∂‡ÔÔøè
+-E@Oãq•Áî IÿèS„ëÃ~÷Ç∆=Òﬂ¿ù‰ö⁄¶±D˘p9â©ü„ª»f8§¸ê∏7∞’¶TÁL6b~uå!È!üÇÍ]¿V65}˙’T8[≥ªœ˝Ò3%x≈b‡yﬂnÕ'ÕPÛﬂ23]∞ôõØÁçºt≠¡=Ê”#L˚…£≥‰˝ß÷SÛÓk÷ñ›ÂZ¶î9˜„8≥<Z›Ëâ<ŸÖ%ÖTH¨—ƒàk^b~|;ΩrE¥Jâπˆ4Ø—toÍ>ç5)4¨ﬂÅa\wyéJ—‡ˇ»¢®…
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/3f/bf15609f117f0dbfd7817b27513ab03aed43d1 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/3f/bf15609f117f0dbfd7817b27513ab03aed43d1 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/41/0960cd184517648d510cb29c2c30dccf3a6874 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/41/0960cd184517648d510cb29c2c30dccf3a6874 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/41/3622e09ea53f6724c9d47199c962f1ed6f76f4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/41/3622e09ea53f6724c9d47199c962f1ed6f76f4 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/41/5fa3a9cd5a435978c3be40be491ed6b31c1416 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/41/5fa3a9cd5a435978c3be40be491ed6b31c1416 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/44/1712f9379a4a17745f2fdb8705635b790f7277 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/44/1712f9379a4a17745f2fdb8705635b790f7277 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/45/37b3182b88b9f17d7940e80b8c8a67488f9741 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/45/37b3182b88b9f17d7940e80b8c8a67488f9741
+--- OS_Lab-P/nachos-project-master/.git/objects/45/37b3182b88b9f17d7940e80b8c8a67488f9741	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/45/37b3182b88b9f17d7940e80b8c8a67488f9741	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x}PMK√0ˆú_Ò¶ "CsÙ4ÙXDèÍ!MﬂÆÖ∑4È°»˛ªi“Nú`	yÚ>_)˘P‚~µπ∏j≠·°"H7:£ôo)Dk=:›Zï·K ,”ËuÀTËéﬁWÎœmƒßA&ª˜ÕVD‡•–õ˚^…'Î)—Æl`Ü#M?BfI!›ë„ïtUùöÒˇÖ~¯mˆ[Ú›Ã&A)Ö¨°v=iOœ°ÅZ∆2‰9ÓñÜSÀ_û”Ï)Â˘ÎI#ï8ñ0—ØÇå!ÁÍÅyº¸∞KÎ#à≈t∏)j¸m‘:§®Ô(æß≈É7
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/49/0f90b919487b8ecea343f425011aa36fdcfe02 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/49/0f90b919487b8ecea343f425011aa36fdcfe02 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/49/104b1a9094c5a73b6029c731bf898d1f959110 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/49/104b1a9094c5a73b6029c731bf898d1f959110 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4a/782d65448a5fbf732dbc414888858a3474450e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4a/782d65448a5fbf732dbc414888858a3474450e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4b/d0664018b7424541ac0be5363c2632dd196d38 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4b/d0664018b7424541ac0be5363c2632dd196d38 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4b/d712f19c8811c511fcbe31b9945db899fdd021 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4b/d712f19c8811c511fcbe31b9945db899fdd021 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4b/db8f746b1a58170966f1e8032f02a7ef01d4de and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4b/db8f746b1a58170966f1e8032f02a7ef01d4de differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4c/01ce1414cefc062ab91723003381c1b4cef805 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4c/01ce1414cefc062ab91723003381c1b4cef805 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4c/1f408aa6d686da037db0c4ca40d15ce5f735e0 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4c/1f408aa6d686da037db0c4ca40d15ce5f735e0 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4c/e3dd38ad80fe6b465c3386451b8b88a653084a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4c/e3dd38ad80fe6b465c3386451b8b88a653084a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4e/d8291f6501ce8d3661123b824ef925043df362 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4e/d8291f6501ce8d3661123b824ef925043df362 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4f/9156aa53a56ead0449108574089e6731d4f2d9 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4f/9156aa53a56ead0449108574089e6731d4f2d9 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/4f/af8a2a92da071f909a7e2006f9816d15a7e2b8 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/4f/af8a2a92da071f909a7e2006f9816d15a7e2b8 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/50/fbb2b3826946b92b8563bef6211fd60398e0b4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/50/fbb2b3826946b92b8563bef6211fd60398e0b4 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/54/e32156b01c7c09c3e147a4efe6e0e23a293d2f OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/54/e32156b01c7c09c3e147a4efe6e0e23a293d2f
+--- OS_Lab-P/nachos-project-master/.git/objects/54/e32156b01c7c09c3e147a4efe6e0e23a293d2f	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/54/e32156b01c7c09c3e147a4efe6e0e23a293d2f	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xmê1k√0Ö;ÎWôúBDáîBKÜ`Ë`´ÿÚ–Iÿâ€
+-ñÜ@ÈÔùÑ‹Ü‘ã∏wﬂª{Án∞lü_D#?©é¢*ˆ2[Èì5f3ÙﬁzÏ/nµfáRVüôRŒ∑≥_≥˙êÀwQ÷ÏãpØØ‡	^ÅJ¸î	“8ºÂ1„˝‘£1¥ıe∂¿≠Kõ±ç¨A8±q¯/JﬂJﬂa>∑æ≈w…ÄSÇFcà¿L¡L¥ìˇ√ì∑Êxö¨ö\ä™N~Ku'òŒ9<*ŒwT‹Ê!i9—ùÏ8⁄)≈„˜¯:E! ƒÇûŒi˛çT‡ïÏÿ¸oå
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/55/e91eed396e1fe220d35f112b8965d3fa8615f9 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/55/e91eed396e1fe220d35f112b8965d3fa8615f9 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/55/fe1b51e01914be7001cc3b36e0ab23be0e4915 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/55/fe1b51e01914be7001cc3b36e0ab23be0e4915 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/56/12ffd6ce4fdb348692ecc46518607222d8f5f5 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/56/12ffd6ce4fdb348692ecc46518607222d8f5f5 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/58/09accc702cdc91e0d24483004ba2cc0aa6d60e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/58/09accc702cdc91e0d24483004ba2cc0aa6d60e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5a/b69d45e5e43349043f36c14099b984b7478e8a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5a/b69d45e5e43349043f36c14099b984b7478e8a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5b/b71898b541d8bfd8fdd99c4a28bc2e884b0342 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5b/b71898b541d8bfd8fdd99c4a28bc2e884b0342 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5b/e0d89116e3a5a3f303a36dca21f972c8ba4502 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5b/e0d89116e3a5a3f303a36dca21f972c8ba4502 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/5b/edeecc2c637abadf600483e2da61a485036fd1 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5b/edeecc2c637abadf600483e2da61a485036fd1
+--- OS_Lab-P/nachos-project-master/.git/objects/5b/edeecc2c637abadf600483e2da61a485036fd1	2026-02-17 18:15:16.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5b/edeecc2c637abadf600483e2da61a485036fd1	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-xUê?o¬0≈ª÷ü‚…,·_*T`Ï–Có.!æÄ#«â#µ™Ú›{vÄ“±ÔÓwæ˜Ó`Íñ´’C2}QÁì«ΩÆCh⁄˙ÿf\GùÉ;QÄ–}wé*‰ô11Ûâ#mssV…µê?I1RThKËú“È}\üBhÎPe⁄Fc¸ÁçVÎ[†gÂÏZÆÌˇèëúœÁØM÷íu|ˇ¥r<P‹ã-^ÿI$„8Ò≤ìL©kYà<≤AzùËß~¥⁄Q$}äLRœê3,ñ3Øùµ^^˜l–Ò~Æ¸;ót2<Ç¢n#ΩM◊z≥HS>¶”q0äw\à/|…|πybû;JÓ]ëp˛€/`Á>@}’ã€ƒ∑ö<®Ì≈/FÇÉ
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5c/f8f8d5b327f16c523832b631a525f28cf6b812 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5c/f8f8d5b327f16c523832b631a525f28cf6b812 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5d/227648c969ce719873287f888db83885bd95da and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5d/227648c969ce719873287f888db83885bd95da differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/5f/403605aa1a00560908c81b34db18a9c99e8de7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/5f/403605aa1a00560908c81b34db18a9c99e8de7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/62/8a5c95c6b1086ebf46d5ffcda6f7f2f19acd6f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/62/8a5c95c6b1086ebf46d5ffcda6f7f2f19acd6f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/63/1f32ef09c6624393d95b3aff5d0de0380f5ac7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/63/1f32ef09c6624393d95b3aff5d0de0380f5ac7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/63/bfc985abc340e31149408bc3a05548787b97b3 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/63/bfc985abc340e31149408bc3a05548787b97b3 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/67/231316943642cd95a7b4b89e0fce7bc8513a00 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/67/231316943642cd95a7b4b89e0fce7bc8513a00
+--- OS_Lab-P/nachos-project-master/.git/objects/67/231316943642cd95a7b4b89e0fce7bc8513a00	2026-02-25 17:28:00.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/67/231316943642cd95a7b4b89e0fce7bc8513a00	1970-01-01 05:30:00.000000000 +0530
+@@ -1,3 +0,0 @@
+-xçT€n1Âï|≈àæ¥U.!P!A©BUûëww“≈±ÉÌM	æù3ﬁM∫©êJî€zÆgŒÒ÷ÙÙ≈ÀÁè&äeÕUc9åÎ¡dÚxfí°òBS¶&p§•îj∆'∞©®í∏1	!Åå´z¡{dmÇÿ›0áXââ¸≤ç¯5âL`“L;JûB„∆ƒõ¶~≥rS':-œËÈ≈≈≥æ^–µØ˘Ü]äm.¶ØN∂¢§ùûLç4Èƒh*zg-Â<e"á-Wc¢93ï˚
+-„:£:<ìÛIJŒÄ¨¨%ô$ﬁi2§∑b
+-±ZKÒ~iç¨∂[Çq0mÇﬂJDP'≤t/i>˝ÙaˆıÚ√ı∑OÉà„£38∫“6”ìC+„˙IÔXx|“≤ptˆÊ{√ø’vuVKo≠øwCh4FjÎ˘é≠Iü∆lõR!”h§i‘µ∫'Ô7Úh"9Êä+•p≈º!M∞ ©•TuúìÄÖ∆9¥3ÃÛªU{gå=-MRˆŒòb€˝|/N˙5 ¢MSX)_È_:òNœ^„5?;I5¸d∞÷JØSZ÷nÃaé„6„ë¡ÃJìˆ ‘ËAˆﬁz© ?»u·Øw∫»ôŒ;gØ≥”˛äyıÖ§÷∆lEÖ÷ÅJ„®¿h˜W®ÖWı√3¶gzi)àZ˙	L)G\N°Û¯˜’Õêd	p1ï»¿∏€öC3¥M¥@{ù…C*º∑Ë¿I¨¡dáôß¶â-Ï=U1ôp‡17óSOk.Wˇûgπ˘Wô6M¢mØó∑DçUS0ª–ÂuÀöÑŒ}û1[N\›’«jr©UJP®ü-X.ÌwL+ö;¿iŒvπ@Áyq6¶ [÷ÀkÑ‚:àÎ.];∏Ãˇ&» Í4Î¸.A»õ÷Â¸ÌyK£ûA∆(’Ú˝–⁄>4d∫w©rDWcÍQ°˜'◊>p| £õf«Ÿˇ≈bá6Uá$∫˜¡R¸∆ù8aWÅmÖ⁄ﬂêU9'
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/67/56795a49d9009118a2c9903964590cb1b4b1ca and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/67/56795a49d9009118a2c9903964590cb1b4b1ca differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/6a/422352aa21694006a0bccdec18149508ca9e2f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/6a/422352aa21694006a0bccdec18149508ca9e2f differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/6b/559635af7b940deb9b2d774452a876166bb200 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/6b/559635af7b940deb9b2d774452a876166bb200
+--- OS_Lab-P/nachos-project-master/.git/objects/6b/559635af7b940deb9b2d774452a876166bb200	2026-02-25 17:28:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/6b/559635af7b940deb9b2d774452a876166bb200	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x•œ¡j1Ä·ûÛπe2ôdî“ıPë“{…NF∏Ó„°oØÙ|Åèˇóyöj∑¯•7UãÑLË¢∏ËcÖMa(Ë4•$ÉíäÀDf…M/›ñ1éMÓò<S"ØôÉì∫±óB8ƒhÚ≠üÊføÜ˝vÿÓVáÔa?¸|ÓÏõ\—è‡·£÷ﬁóuñuΩº[«åÄ¿Ì+F˛Cª>Aò•’π’˛˜{ïìñ€˘Å’i9ÎÙ8—bÓtN#
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/6c/69cb3fafddf7675c9045a0aba37cb723d0e427 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/6c/69cb3fafddf7675c9045a0aba37cb723d0e427 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/6f/b0e6436f1aa77020239a08561fa35f9a151992 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/6f/b0e6436f1aa77020239a08561fa35f9a151992 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/70/b6925b91c093998616e5efd901b5579b4aa0a5 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/70/b6925b91c093998616e5efd901b5579b4aa0a5
+--- OS_Lab-P/nachos-project-master/.git/objects/70/b6925b91c093998616e5efd901b5579b4aa0a5	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/70/b6925b91c093998616e5efd901b5579b4aa0a5	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-x=ê¡j√0D{≠¡ˇ0§«‹°áﬁJØ˝Çç¥≠Ld)H´öÚÔ’&%{ÏhÊÏ¡«∆›Óa”É¨L€†¸úÊìgúR¸N4C"Ñ≥`q,éÍÉ¸õÖgCﬁc
+-¬ÈãcâÈòE\1•Ül)ZWª82dâ¯!_8ÉÇEb))Tπ‚Á‚Âé⁄¥M€<M¡¯b´‘‡V™◊~Ã4ÖnçsÌ≠£ ç∞WÉJ∑Øx≥∂€éœ_÷˜œwÚ“È™Œzâ5O∆±E_ª/mÛÕ±V1
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/71/36b45c84fad9aff31a06ba8f5679eaa6b66f2a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/71/36b45c84fad9aff31a06ba8f5679eaa6b66f2a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/76/c401278acf0e8ab57e1490c7410d8629d1587e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/76/c401278acf0e8ab57e1490c7410d8629d1587e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/77/0609a314ff1d6959b2a7013c7a8ed8f0f667bf and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/77/0609a314ff1d6959b2a7013c7a8ed8f0f667bf differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/77/74f6445d9f76c00999589e019833a2b85a225c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/77/74f6445d9f76c00999589e019833a2b85a225c differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/79/1c886375923f3ceea46b61b65e713f9f58d43e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/79/1c886375923f3ceea46b61b65e713f9f58d43e differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/7a/b0095a60eb1787057704183e9e34e6edce9fb3 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7a/b0095a60eb1787057704183e9e34e6edce9fb3
+--- OS_Lab-P/nachos-project-master/.git/objects/7a/b0095a60eb1787057704183e9e34e6edce9fb3	2026-02-17 10:21:14.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7a/b0095a60eb1787057704183e9e34e6edce9fb3	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x=ê¡N√0Dπ‚ØïKâÑr™Ñz‡Ü8 $æ`/8™cWˆö4B¸;õ6bñw<Û÷⁄Œ«è˚˝M[É¨mzÉ˙ˆcOûqJÒ+—âŒÇ…±8N–yŒ¬cOﬁc¬Èìz∆”17JX ØE#6ÇÓ‚øò≈ë,BÜLﬂ‰gP∞H,%ïû8/+®5ÊnΩ/ñ±Y1ç€£s1“™-~¥a~˙øû˜ªá›µüq¿só´Ûˆ⁄ø'5øï±öU∏$^»KµæÍ.B˝ıé-Í÷¸ö?µX‹
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/7c/2eec1cb797d4afd4e887f394556eca169d6f27 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7c/2eec1cb797d4afd4e887f394556eca169d6f27 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/7d/1a3748f23ff0a35955c524c319397b800d7a7c OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7d/1a3748f23ff0a35955c524c319397b800d7a7c
+--- OS_Lab-P/nachos-project-master/.git/objects/7d/1a3748f23ff0a35955c524c319397b800d7a7c	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7d/1a3748f23ff0a35955c524c319397b800d7a7c	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x]íÕN1Ñπvüb(~TïBBpFBË°ºÄ7În¢f„*q®‚›q ü ßXâg>O“GÈq}ustyOQóÆ√≈l¶]dÏ≤åô&®@π(ˆû’sFÆ)Ö4ÇPãïﬂ◊ˆí∑ei˝M‚±Z√ vg^^ã£ÁPOä‚´;Ÿ'´´ıWfO´Á˚[l$£»ƒ»LE“‚èG¡>®«h‘1êäÊÍ¥f.Õ∂ujò∏ÿ4/úN⁄®x@¯¥{"Á•Ä”K»í&N∫÷Çû·(Û¶∆¶"U\Êc`ï≤” 	°¥(lq§¸ﬂ‘0£™2ë˜	k∆‘"r<‰Ωiá^•∂x‘á≤8ç◊‰õ˝/Ã?BFCó:zõ‹∂{â√!…_ﬂcπÏ∫ìê\¨ˇº¿“œª.$≈D!ùù„≠É≠{ˆ≥Ûª√ﬁ~Am—;o°ô {˜ˇ\¥ó
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/7e/5e03083579f44eb739219c970fe428f0f22408 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7e/5e03083579f44eb739219c970fe428f0f22408 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/7e/d6ff82de6bcc2a78243fc9c54d3ef5ac14da69 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7e/d6ff82de6bcc2a78243fc9c54d3ef5ac14da69 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/7f/62dc70d7beac90dd7d50842c4088829e91013a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/7f/62dc70d7beac90dd7d50842c4088829e91013a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/81/7e506a3b940215522457939b24d5ab2c6071c4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/81/7e506a3b940215522457939b24d5ab2c6071c4 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/81/d23de9cdbfe233f37b689dd3932edae505ea0b OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/81/d23de9cdbfe233f37b689dd3932edae505ea0b
+--- OS_Lab-P/nachos-project-master/.git/objects/81/d23de9cdbfe233f37b689dd3932edae505ea0b	2026-02-25 17:28:00.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/81/d23de9cdbfe233f37b689dd3932edae505ea0b	1970-01-01 05:30:00.000000000 +0530
+@@ -1,4 +0,0 @@
+-xMê¡N√0Üπíß∞ •ÎP[:Hw‡Ñ¥+ó,…ñî4ôó
+-°Ω;NS!|∞dˇ˛?;9ZÑ›”„MSó≤´ÉÍˆ`∆ãUp	˛¯ËUDòµB≠PÇ¯QçÇ[∆°
+-'.Ã>|∆ö	Ú6ëEz‡	úÊóa‘S#Œæ∏ùTÓ$ÖSp‘&xPq≤∏Ç∆Óåví
+-äSÎÇ1⁄#7Æ‹¿ä‘»÷˛Ø6˜CœñÍ‰Ciû€ﬁÏ(m∑õlJ∆$$˚ÆM—$gFíSº¢êÚπ,^m¨Ï>\ÒonYsÕ€öÊÖ[,W5?⁄Ã§øv>ù ÖV™Ü]Ÿ/Æîoô
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/82/a27f18b1ffd0ee40fa5cc7087732d6504f1728 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/82/a27f18b1ffd0ee40fa5cc7087732d6504f1728 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/82/ff1257203611f2c58e97adbc25aed203d1733d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/82/ff1257203611f2c58e97adbc25aed203d1733d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/84/e8b6765454bd168526ca18f090c025d75493a7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/84/e8b6765454bd168526ca18f090c025d75493a7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/86/4ed9c7640868f15cf43185ae68a0be898e73ed and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/86/4ed9c7640868f15cf43185ae68a0be898e73ed differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/86/9a71d9c0a57ef6bbc5eb606721484e031a54cd and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/86/9a71d9c0a57ef6bbc5eb606721484e031a54cd differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/87/d3f5b321700e9d78f03801b4979e50afbedb49 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/87/d3f5b321700e9d78f03801b4979e50afbedb49
+--- OS_Lab-P/nachos-project-master/.git/objects/87/d3f5b321700e9d78f03801b4979e50afbedb49	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/87/d3f5b321700e9d78f03801b4979e50afbedb49	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x-ç=Ç@Fm›S|¡F(¿hÈ,å—òFÿ∏?dBåÒÓÓäÕ|Õ{oj„kÏwáUU¿MˆÆ}Ÿ(Îõ∂Éa¡wÅ,ƒCxÃ=KœÒ`|ç¬∂!c†ùpxP√ò}xée,§»iäJÎAâ˝Å“ì 0µ ∑X]¨ëk„ßÅñE≠î⁄h◊ò©edπÏ3•dIªmé7.…9Ov{ç≈¥y~ƒG}∑DŸ
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/89/f84867b6cf157fa118628f8c5967428bf0b552 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/89/f84867b6cf157fa118628f8c5967428bf0b552 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/8a/3b00369ce8ce9f85b64ff53800cfea332ea139 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/8a/3b00369ce8ce9f85b64ff53800cfea332ea139 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/8a/fe62f771caa6cb9416b44d36800240505b9b9d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/8a/fe62f771caa6cb9416b44d36800240505b9b9d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/8b/8dfd96877f61dbc7b467ce08f7ffb2ced5e2b1 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/8b/8dfd96877f61dbc7b467ce08f7ffb2ced5e2b1 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/8f/860f642263b287c7dce0a35c469e6320c5b67f OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/8f/860f642263b287c7dce0a35c469e6320c5b67f
+--- OS_Lab-P/nachos-project-master/.git/objects/8f/860f642263b287c7dce0a35c469e6320c5b67f	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/8f/860f642263b287c7dce0a35c469e6320c5b67f	1970-01-01 05:30:00.000000000 +0530
+@@ -1,3 +0,0 @@
+-x}QMKƒ0ıú_Ò6^RvïÑEÎû¡À*xTi>∂Åi*M{X§ˇ›§•l§sH Û>f^
+-™‹ÔvW◊Œ+Í¥ß†$—m…sæE%ù~b©R6∞éÃAVÊÛ{pY(ûÕÑ&„èmπÅ”Á7ó≥°oÎ¬EŒ6á√‚µ^O“IﬁY·tÑº˝/&£∂YÜ’7wstbº7—ı£çÁQó8x6:ßn™9b\Äp‘—⁄hÑN)ÇÌàN´/ø$À_ı„ˇæáÆä˚,Ÿç C>„º¿3’¡\“z
+-Ê5ﬂãß∏ÜÅï1}û∑g=˚:´~z
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/95/2a39f5ff684311429ac571f7979c511916c745 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/95/2a39f5ff684311429ac571f7979c511916c745 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/96/907b9525a519b4510414db7b85bc03b3dfd88b and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/96/907b9525a519b4510414db7b85bc03b3dfd88b differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/9c/948047e604be8807192629c545ab322096ddba and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/9c/948047e604be8807192629c545ab322096ddba differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/9f/01f935d5d746ce21495d688a9e7158a5b97fa3 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/9f/01f935d5d746ce21495d688a9e7158a5b97fa3 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a0/60d6fea0b264e53c6e6bb946774ad5383d8385 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a0/60d6fea0b264e53c6e6bb946774ad5383d8385 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a1/d8011bc6a7234ee90641a8e7cd26dfd9f701c1 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a1/d8011bc6a7234ee90641a8e7cd26dfd9f701c1 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a2/a57a5267c37aadd146730be40a7e747704cc5a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a2/a57a5267c37aadd146730be40a7e747704cc5a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a5/d02c73203e17463e5f2ac9eb556369a01f57c5 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a5/d02c73203e17463e5f2ac9eb556369a01f57c5 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a7/40854ae9efbf1d674b6ef9900ecabcf32b3ddc and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a7/40854ae9efbf1d674b6ef9900ecabcf32b3ddc differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a7/ca612e89fb308cb148f87aa5e089dade8b493c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a7/ca612e89fb308cb148f87aa5e089dade8b493c differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a7/cf79d6365b9f22741c976ff97054543861eacd and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a7/cf79d6365b9f22741c976ff97054543861eacd differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a8/8186ce815d4105a43c6c3ed8ec72f8e31c9aef and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a8/8186ce815d4105a43c6c3ed8ec72f8e31c9aef differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a8/b555154d505dbc7bcc303a3b9d9e369d37ab32 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a8/b555154d505dbc7bcc303a3b9d9e369d37ab32 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a8/c5fe4c1f83c1adbc502c19e533068b03a205a8 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a8/c5fe4c1f83c1adbc502c19e533068b03a205a8 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/a9/6f22894ec44f8610fd1665b4eaf6df79db035a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/a9/6f22894ec44f8610fd1665b4eaf6df79db035a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/aa/c9459841ba494b88a83e31dd644d8b4208f0dc and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/aa/c9459841ba494b88a83e31dd644d8b4208f0dc differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ae/17545f239585a2ed7c24f2e2fb976a67377e0c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ae/17545f239585a2ed7c24f2e2fb976a67377e0c differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/af/6dd02a5ad04935bfc23c82357fcc9b12a1b28e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/af/6dd02a5ad04935bfc23c82357fcc9b12a1b28e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b1/a82bc5e6a3011e536d9862867edcf2b956ca8c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b1/a82bc5e6a3011e536d9862867edcf2b956ca8c differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b1/c3bdb8c19d91024b423d2f34390e8ac07b92c0 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b1/c3bdb8c19d91024b423d2f34390e8ac07b92c0 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b2/aa4f70f9d683c69c1f16df8b02ebe1d656e776 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b2/aa4f70f9d683c69c1f16df8b02ebe1d656e776 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b2/fa8a8b1040b98a975e7d459f56bed440bbcd9c and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b2/fa8a8b1040b98a975e7d459f56bed440bbcd9c differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/b3/447c5c6b5e913ffa104351579df7cd08afb5fd OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b3/447c5c6b5e913ffa104351579df7cd08afb5fd
+--- OS_Lab-P/nachos-project-master/.git/objects/b3/447c5c6b5e913ffa104351579df7cd08afb5fd	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b3/447c5c6b5e913ffa104351579df7cd08afb5fd	1970-01-01 05:30:00.000000000 +0530
+@@ -1,8 +0,0 @@
+-xÕXMo7Ì5˙ıPπ—⁄nZ∞‘H›∫0`4Å›¥á¢jóÚ^ë*…ï™…oÔ„«Ævµ™ÎÉ§faH93Œõè'M5•Ô^~{Ò≈ŸôµLÛTI£
+-~ö¶Ω≥≥g∑™¥BrC≠ñ"Ú>Hi%≈{ûKSnYE6ÁÙ¿◊S≈tÊ4ôÃ(⁄¢LòE¡÷îco≈4ßå/O!à?∫Tãµ˜π•AzBﬂ\\ºHÚí~ÖÕ[~œ•5§f˛àwR,π6¬Æ› %+ƒLi)ò3EØãÇºCöÆó<;%∫„ûƒNsÇ¬Ê3Ie·
+-9w1ñY°§3ÛÖ`SQ∏≥‹6nëLÃπv{∏áf[>2J∏NÔK!”¢Ã8ı'ˆÀ≠Á˝NJˆÚ8óÔÄó¿kπ(Ìh‘Yrr˛πñ¬
+-ƒÔ="§µf_8€W¢‡}J3˙Â›ÕÕêJSIBÃl∞˜P◊∫·l"Ö|—+a¯P±åfZÕ∞04É]àÔ%(IØ◊	¿éòRd&}]_ÎÑ>Ùú£1}(ÈIæB™˙ÚKÉZaË]?{≠B•Q˙ˇê
+-^áÑÏGëˆ
+-ilﬁÒ9[‰JÛñËêŒ!˝Ò‡Ú©°¨9+pfQ±Ã2Ä´À‘ñ®-_D∆•€vÇŸu}PAóÒÇ√Ì&Çù∏·@j-DHéÒüπΩD¬’aæu¿»%!K-⁄ã]/\oµ≠¶:DÀA≈¢£‡$w}óÈµÎ{˚ä∞ØÇN6åF—ﬂ:∂^.Õ«Ω:›ì…ÎÙØR É€	ûLﬁbÖ=«9Ô≥Êß7WÑ‘˜uìcäÓªd¢`SåùPw9*£	]2©}ÿ‘X2π»Ã‘ájé‹îà„ë@º≥pl√à"q ˘ÜVDÕr6„⁄µ;Ô•,Á”0I|ˇ´¡˜Cq_à
+-iw3¯ﬂ4∫ÊƒBUDnR¢…Y¿„|å∑Ô˝˛òû?ïêkî¡¿‚O»m!Â∂ë∞ÉÜ»+B4’∑Múê›≤{bƒíõÂè>O¬k‹véxpé‚ñ>‘∏_K‘¨.¸Ff@M!Ç^Â\:NÑåPú0€ra«®|(–IZ+…´¬ﬁg-/ï»vA_yÔäŸüã1îL~sUz¿QÛ¶¥6÷Q|
+-©Fidî–ÆÙAU£%ÿ˛\y…øá'ËÊjUŸƒ@Õ»#.œkÉçŒ”ÿ	‰üLOúÏ¡˘I∏«h‘öÚa±˝≥e(è8_œ—6G	-NÚøêî Û∑eõ•¸ÆUã¶Ño}[5yxû“Èm[.á¢IÛ™V\;•U@‡)·∂P›≈`Dß¡9é–0·÷À®`à4#~ÛÓ`–a+¿gπˇfÎá™'\Â`ˆA8*êj.±:®ÆS—∫=NÑ˝ êa3Óh†·¯)¡˝X"˘ﬂû’Ã¥A:2	0ˇP[qŒîlﬂj'5¯Ñä$
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b4/068198953efcdf3024b939a2ab9ed7331ef826 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b4/068198953efcdf3024b939a2ab9ed7331ef826 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b5/23c5b29e9d39f4cf30b35a59af21c10ba76a26 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b5/23c5b29e9d39f4cf30b35a59af21c10ba76a26 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b6/6ea57afe08f3d519771d054f453ed6919287f0 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b6/6ea57afe08f3d519771d054f453ed6919287f0 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b6/7f75c72a0d9d770e936d6de10d53fd3ae92fb7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b6/7f75c72a0d9d770e936d6de10d53fd3ae92fb7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b7/33b6fe6d81f8fd13f3c381ed0e91acba78063e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b7/33b6fe6d81f8fd13f3c381ed0e91acba78063e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/b9/1b8230076c6222f3cb33cdd232e6f2bbb69ef7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/b9/1b8230076c6222f3cb33cdd232e6f2bbb69ef7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ba/35fc276e383e87881b4f14b25b35168d7f1a31 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ba/35fc276e383e87881b4f14b25b35168d7f1a31 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ba/789c9135d04506e759d03128027c82e587ab17 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ba/789c9135d04506e759d03128027c82e587ab17 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/bd/bea7318bfba86ace0043776c92e8a6a2453e80 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/bd/bea7318bfba86ace0043776c92e8a6a2453e80 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/be/6b97bce83601be5d05a8a127d629b745dfe62f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/be/6b97bce83601be5d05a8a127d629b745dfe62f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/be/9f7d67b3e3b5d3a7e259e868b15c54dcdf06ea and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/be/9f7d67b3e3b5d3a7e259e868b15c54dcdf06ea differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c0/00c6434fb524ec5cd01d348c75b91d380c359b and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c0/00c6434fb524ec5cd01d348c75b91d380c359b differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c0/58fd76e2da92f0ff627eeaf3bcc021437dc005 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c0/58fd76e2da92f0ff627eeaf3bcc021437dc005 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c1/8c317bb385c27bc4f6ead8bb2d85a55ac8faee and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c1/8c317bb385c27bc4f6ead8bb2d85a55ac8faee differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c2/cc9c01eccb13bd5df13333cf25f979dfa6d066 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c2/cc9c01eccb13bd5df13333cf25f979dfa6d066 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c3/f81d4faef0e2798db53237687cee2e44616f3d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c3/f81d4faef0e2798db53237687cee2e44616f3d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c4/b7f0e816e83ecbcaf1eddca03efbc9ee975338 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c4/b7f0e816e83ecbcaf1eddca03efbc9ee975338 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c5/1935a4879db1423410edcdbbde10d4fce67c2e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c5/1935a4879db1423410edcdbbde10d4fce67c2e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c5/df6a94b91ada3a39cf1141fba31af53b85aa82 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c5/df6a94b91ada3a39cf1141fba31af53b85aa82 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c7/9d58330ff25ba3527f4458c1e04e6e86d03fd8 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c7/9d58330ff25ba3527f4458c1e04e6e86d03fd8 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/c8/493cceffd43b4aa4b439ba80cfa534543be712 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c8/493cceffd43b4aa4b439ba80cfa534543be712 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/c9/1f96b1ac5c1be7a06440a8ecd71c62d8b0866d OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c9/1f96b1ac5c1be7a06440a8ecd71c62d8b0866d
+--- OS_Lab-P/nachos-project-master/.git/objects/c9/1f96b1ac5c1be7a06440a8ecd71c62d8b0866d	2026-02-04 16:30:17.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c9/1f96b1ac5c1be7a06440a8ecd71c62d8b0866d	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-x+)JMU0∂4b040031QHLI)*.HLN’KNf``∫<”˘„ˆÔ’∂◊NÆö/Õ9)˝¡$uØÆclöd\2kñ…æj=≠*i®≤‘¢¢º|ΩÜ‰˝'[Wvx,ËÈ–}xA®GEıÙÕ0%…©%ô˘y ó^–)V∞w≥ã◊:˘:49sÅ|¯Q®∫Ï‚ ‚‰ƒú†iV≥”ˇÿ≠ÿ#-Ω[<ˇR“«Œ∑h™2Rs
+-RãÄj„ÃXWI1Ñqrúê6π-±Ú‰ºﬁÁPµy˘ii@çuY÷SòDÉT¬'œVπ∫Z'°TEqe^rFr~^q~8@6ª‘ƒd«M¥ˇ%‡>˜˚Yéı[ˇbSö¡‡øæKk“-v˘	≥Íÿ~6Êä.¥ÆÊé‘QúèæMÁ+>’°Øvœª˙E«@ﬁóŒ
+\ No newline at end of file
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/c9/869bed1ce505b074080322047efbc2b15a9d08 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c9/869bed1ce505b074080322047efbc2b15a9d08
+--- OS_Lab-P/nachos-project-master/.git/objects/c9/869bed1ce505b074080322047efbc2b15a9d08	2026-02-04 16:30:17.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/c9/869bed1ce505b074080322047efbc2b15a9d08	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x+)JMU07c040031QMÃNMÀÃIe8Ò∑Ï—≠I˛'’Ω˙ºÁÄ¢sÌV45z)©Sµ,ø˛œptöu¥˚Ù9Åíb«]Åç"ñ
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ca/b8ce4cc324470556db701c43c2e8383c7d041b and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ca/b8ce4cc324470556db701c43c2e8383c7d041b differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/ca/bd10b6452162c7f28fc2350f41434760bf71a1 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ca/bd10b6452162c7f28fc2350f41434760bf71a1
+--- OS_Lab-P/nachos-project-master/.git/objects/ca/bd10b6452162c7f28fc2350f41434760bf71a1	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ca/bd10b6452162c7f28fc2350f41434760bf71a1	1970-01-01 05:30:00.000000000 +0530
+@@ -1,3 +0,0 @@
+-xUP=O√0eŒØxdD@B–°™: ñ–ò+'π$V_tÁP˙Ô± «ríœÔﬁWÈ∏ƒ˝√‚Ïq¥Æ∂æ≈∆kê±
+-ñΩ.3\°ÂÄ¿°∂BU`9¢LõU«÷◊8t$Ñ˘´8Ú(8∞Ï·ˆ5±‘Éº7˚»B˘:O§Õº _YR\<m±y;ø¸Û¸b™.RfÔjZZfJÑ‹«+ä1G√„*Ó{„k8Î	<Lq≤Ï'e˙“`$$á£íé>»an≈Ù
+-Î1+MDûÌ†®ÑUãH>XGÚ·[juõ¶(≠7”§È4-Ô|Sëbº:h™Ù=U<ã1FoB∫ü\bÇq∞°√)Ì'VÉ	›.Æânn”XD4ûø
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/cb/0ea769306b7d76ab413190387328c89f0e80c6 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/cb/0ea769306b7d76ab413190387328c89f0e80c6 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/cc/ec73267cf2c955089fe938b89cb689596eac4f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/cc/ec73267cf2c955089fe938b89cb689596eac4f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ce/30385faec878d35fc28779552f010282f138ea and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ce/30385faec878d35fc28779552f010282f138ea differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/ce/75967c9b482ef996b9d634c799c1d2e96070be OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ce/75967c9b482ef996b9d634c799c1d2e96070be
+--- OS_Lab-P/nachos-project-master/.git/objects/ce/75967c9b482ef996b9d634c799c1d2e96070be	2026-02-04 16:45:12.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ce/75967c9b482ef996b9d634c799c1d2e96070be	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x=ê¡N√0Dπ‚ØïKâ§p™Ñz‡Ü8 $æ`/8™cWˆö4B¸;õ6bñw<Û÷⁄Œ«è˚˝M[É¨mzÉ˙ˆcOûqJÒ+—âŒÇ…±8N–yŒ¬cOﬁc¬Èìz∆”17JX ØE#6ÇÓ‚øò≈ë,BÜLﬂ‰gP∞H,%ïû8/+®5ÊnΩ/ñ±Y1ç€£s1“™-~¥a~˙øû˜ª›µüq¿só´Ûˆ⁄ø'5øï±öU∏$^»KµæÍ.B˝ıé-Í÷¸ö?lX€
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/d0/35ed0962f5a46b7494d8c05570de6b640f537f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d0/35ed0962f5a46b7494d8c05570de6b640f537f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/d2/84275aa087de5fab3a79d55a8dcc74473eb62d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d2/84275aa087de5fab3a79d55a8dcc74473eb62d differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/d3/b78287efbfb298a3e5a719ad23710235680e3e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d3/b78287efbfb298a3e5a719ad23710235680e3e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/d7/bc40f5e0ae7c8af250206333b2e1bfcb7afa80 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d7/bc40f5e0ae7c8af250206333b2e1bfcb7afa80 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/d7/bca5fcaeb70872b48c2193edcb49fdbf01be05 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d7/bca5fcaeb70872b48c2193edcb49fdbf01be05
+--- OS_Lab-P/nachos-project-master/.git/objects/d7/bca5fcaeb70872b48c2193edcb49fdbf01be05	2026-02-04 16:30:17.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/d7/bca5fcaeb70872b48c2193edcb49fdbf01be05	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-xïÕ¡¬0@QŒô¬w§ M†RÖ∏r`«uÖMPq˜±¸˜•-ã9Ùîvæ™Çaåå3f¢Y9Âƒ$"YIxr)¨JÅ7ø∑nm´ˆ`ÂS¡H3˜W«“Y=]¬à1˜{<&Ú˚π˛_Ük57~Ç¥I√xz7-
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/da/b88e27be333a96e5172bd9e2744df71f793c15 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/da/b88e27be333a96e5172bd9e2744df71f793c15 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/da/eb42dab46a6029edb2814c350678ccd437ae95 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/da/eb42dab46a6029edb2814c350678ccd437ae95 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/db/2cbf34173f305724d81498d2415f3b5fe8b5f1 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/db/2cbf34173f305724d81498d2415f3b5fe8b5f1 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/db/6b8e91fac0374943ea75cf9e1bd47dd4d07566 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/db/6b8e91fac0374943ea75cf9e1bd47dd4d07566
+--- OS_Lab-P/nachos-project-master/.git/objects/db/6b8e91fac0374943ea75cf9e1bd47dd4d07566	2026-02-17 10:39:56.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/db/6b8e91fac0374943ea75cf9e1bd47dd4d07566	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xïéA
+-¬0E]ÁŸ%M¶M"n]xàdf¢A”ñ6EèoÆ>|xºás)πJm‹°ÆÃ“DÖŒ'G>E0Ïå•®∏'J—≈—¬‡ “£X¬ SïIÌT6yGâD¯D–såºaØèyï∑yüÚ3»n∫π¥Ω‰\Î“ÏÚtñΩµΩQ‡˝(èj0J‡ØØÚˇ§∏ñÂ≈•E2Iú€|™‹ﬁπ‚#OwÒ∑*L
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/dc/67bc35aa23e87a47a0ed5215f652c28a1e90a4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/dc/67bc35aa23e87a47a0ed5215f652c28a1e90a4 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/dc/ab36897516c27bcd1ef003dd65c2f9ca63e719 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/dc/ab36897516c27bcd1ef003dd65c2f9ca63e719 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/de/fec39a60c8cfb1c86682703691efb8b61fe088 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/de/fec39a60c8cfb1c86682703691efb8b61fe088 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/df/2a624b0642c10169aaa9017df77d48e9cee1b4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/df/2a624b0642c10169aaa9017df77d48e9cee1b4 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/df/3ff0de532e709fc762ede1156ecba5e355287d and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/df/3ff0de532e709fc762ede1156ecba5e355287d differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/df/cc531ad560eabce669731ca68054d85571f78f OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/df/cc531ad560eabce669731ca68054d85571f78f
+--- OS_Lab-P/nachos-project-master/.git/objects/df/cc531ad560eabce669731ca68054d85571f78f	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/df/cc531ad560eabce669731ca68054d85571f78f	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-xeSMo”@Âºø‚Iï˙°∂6BH@n$⁄-R·ÄJ÷Œ∏^∫ﬁuwgcÂ“ﬂŒÏ:) §»Q&ÛfÊ}∏±æ¡€7Ô^·F∑Ωèócø®eu„ÔùÁûñ~-1ŸÆ(Ÿ¥∏)h6Ówª»4(ıµ7ÚÒ)†ïG§À…át>@Ê‡ˆn_Üq∏Z~˛vW)u££¨≈ñB4ﬁ-∫z©‘—Æ]dm≠lNF{¡î¬!9¨Å°K÷Æˆı*ˆÎJPhu$¯Çÿ˘Ñ¡‹˜åI;˚ÇœÁÏÅeÑ¡àf7oç^®ı∫,Qœß†I∆n2aˆﬁFXÛ@Ù]‡˛¸\ïãˆ3Wá÷Uiï€Ñ>d|Q¬≠gHi]Õïˇ[ﬂuØú<¿Aª(r¯0√ûˇ˘s<≥£»‚Ñh·7T≥¸ÏÜˆ–yc.g¨TÍª®‘já@zæ0K˚áp¶RõΩ¿I˝<Ìô«∏®Îiö™Œp’∑CämRµuıì„«§]Ìcâ”x†◊Û`œ`∫‚ ¡è”Ü¨°≠h)Jfª6ﬁù¸eW>…0g8ìº‰l,ØÎÂG•ÆO$Ûë∆¢Í'√W©AŒ\g˝tëQì:±ƒÁVµõY·EóÑY{L=π9.‚)¥à7BL©/ñr¶≤’à)ê,”\:G#m cÀáÕIË	≠ËY^ç1Ë1eŸ’oÓ4ÿ
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e0/9afa1c38fe63c5ff09151caee53954aaa5a2a4 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e0/9afa1c38fe63c5ff09151caee53954aaa5a2a4 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e0/d8ae2a991a5a81ab812bc8d91e5696413fdf1f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e0/d8ae2a991a5a81ab812bc8d91e5696413fdf1f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e1/43c20208ef752c283c962ef6764b2b65b77d00 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e1/43c20208ef752c283c962ef6764b2b65b77d00 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e1/dd29f5517a9e0d33ec7ae590b3103402963896 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e1/dd29f5517a9e0d33ec7ae590b3103402963896 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e2/62ff5bd31e168a29e8161199a407fe0ebc8dc9 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e2/62ff5bd31e168a29e8161199a407fe0ebc8dc9 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/e3/d20e8e4c27227816c3c10ed9f0b2868976db5c OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e3/d20e8e4c27227816c3c10ed9f0b2868976db5c
+--- OS_Lab-P/nachos-project-master/.git/objects/e3/d20e8e4c27227816c3c10ed9f0b2868976db5c	2026-02-17 10:39:42.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e3/d20e8e4c27227816c3c10ed9f0b2868976db5c	1970-01-01 05:30:00.000000000 +0530
+@@ -1,4 +0,0 @@
+-xMP±N√0e%R˛·ñ4Ei
+-jŸÅ	©+ãk_k«ÆÏ3B¸;Á&n8Îﬁª˜ûÌΩı{∏ËÆV•ZY–\ÔÃp≤ß‡èA@#¡®ë4‡Ò3RX∆ÜÉê£Ô±Õgõóƒ"ÂAdÎ¨8ØìîÅ4z¯6a·§√l0&KøV´≤(ã„§M
+-°ö≠Z]eúÛa∆’¯‚\ÆåLõ?¿‹ˆ<MÛ¡á⁄<v≥]wÀÂbñfyf{f˚Ì≥Ã˜ÃœNôœı8dG‹èuıÏ@jc’õ´˛ÔMYﬂó–'a©æ¸ﬂŒÁ[
+-©QA√/‰≈≠lù
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e6/53774066d4e81650570f8c8926e312947d618f and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e6/53774066d4e81650570f8c8926e312947d618f differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e6/639fd86219270db6d937054eda4a27bd021b50 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e6/639fd86219270db6d937054eda4a27bd021b50 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e8/71e7275ad3ab807d5c0b6fbdab7eb4ae84ce3e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e8/71e7275ad3ab807d5c0b6fbdab7eb4ae84ce3e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/e9/4e957f393d84739b1a514a7b7ca66c12bf0396 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/e9/4e957f393d84739b1a514a7b7ca66c12bf0396 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/eb/131488f5b156dc8c4acbc7c81ac88f90044d8e and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/eb/131488f5b156dc8c4acbc7c81ac88f90044d8e differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/eb/40a1af160182923375549a9a34be7b2e2a7a1b and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/eb/40a1af160182923375549a9a34be7b2e2a7a1b differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/eb/ca02a0f0877fc4836b9a7ccc8e7cad68bbaee7 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/eb/ca02a0f0877fc4836b9a7ccc8e7cad68bbaee7 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/eb/d30b15f6a8fe927e3ecb0e948194cb629bdb95 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/eb/d30b15f6a8fe927e3ecb0e948194cb629bdb95 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ed/0b19d2f0cf9cd31039704a84566e96eade7fce and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ed/0b19d2f0cf9cd31039704a84566e96eade7fce differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ed/51841fe316e334d6a0ac41e97f8a3d9207bb3a and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ed/51841fe316e334d6a0ac41e97f8a3d9207bb3a differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/ee/036293bf6f4697053dd62fbe03dd0f9eccf401 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ee/036293bf6f4697053dd62fbe03dd0f9eccf401 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/ef/0649798b5d718519b7d5f9e93fc24d2af33c27 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ef/0649798b5d718519b7d5f9e93fc24d2af33c27
+--- OS_Lab-P/nachos-project-master/.git/objects/ef/0649798b5d718519b7d5f9e93fc24d2af33c27	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/ef/0649798b5d718519b7d5f9e93fc24d2af33c27	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xùíMK1Ü=˜Wº¨ó™Ó∂à∂ÍAT∞ (¥«^≤ªc7ê&í⁄E¸ÔN∂ïı£1áÑdfﬁ<Û&π29Œ≥”ÉC©JB‚jW•é´§”ë⁄c)§Óˆ⁄è'ÀGSœÛ¢õ<Ob9ûÎ§wÒ3ûç≤Aöœ@∏5fU(~KéN1≥Boí%ÈﬂíŸ˜7ï‰≈Ã˜‰6P<πûﬁL&cèRZ*º±5
+-SR6h‰A™ÚXI÷'Zïq8ZssŒüWH	oê¥b/—¯ä–»¬ã\—n⁄∂hj¨ˇ@rVw\˝ç¬yœò¢	æX≥∞bπ#ô˚#‹iO›X£H/|Û‹(kE›GäÀ+N‡)K”ﬁ§H—í¥w_tv◊µN¥,ƒÿí©j∞—U≥i'Ü*¨$sv≥1¯èZé?_ˇÛk∆(È#≤˙ÎÂ3÷ﬁ⁄≈ÍJÒ&>®	≠ùTno∫åi–Z˙MgoùwsH˚ß
+\ No newline at end of file
+Binary files OS_Lab-P/nachos-project-master/.git/objects/f4/e9cb1fb28989fddd023c2a13824f89550f2349 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/f4/e9cb1fb28989fddd023c2a13824f89550f2349 differ
+Binary files OS_Lab-P/nachos-project-master/.git/objects/fd/19a2806ee6b1d73333113598122f1460dc2a20 and OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/fd/19a2806ee6b1d73333113598122f1460dc2a20 differ
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/fe/adac1b8201a059012dfa715317413c75a5b4cf OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/fe/adac1b8201a059012dfa715317413c75a5b4cf
+--- OS_Lab-P/nachos-project-master/.git/objects/fe/adac1b8201a059012dfa715317413c75a5b4cf	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/fe/adac1b8201a059012dfa715317413c75a5b4cf	1970-01-01 05:30:00.000000000 +0530
+@@ -1,2 +0,0 @@
+-xMNπäA›t˚+m2äx,àGh≤ÅÜÀ8]≥Ù1L◊Ä"˛ª›£¬VTıézÔd√	_ã≈«t∫P5©Füvç%4m¯kK	ä9S/BºF!á™¥víÙS•Ï+€ÇN\èüµ™Ÿ¢ˆò˝øC'ò+≈^‡Jˆ≈7Ö4hÿ¨˙#-ÿ`õj⁄wÓóÉ>ÆQdvçŸ€ô›«ñÖ
+-ù®K∂dñ–cÃø«πC |Ÿ≥vﬂ¶¨]ÁÚü|ŸH}tV¸ÑTÏ…ﬁ’≈,Tπ
+\ No newline at end of file
+diff -ruN OS_Lab-P/nachos-project-master/.git/objects/fe/caa50e2dc90124bb14246ca038a9916d74aa69 OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/fe/caa50e2dc90124bb14246ca038a9916d74aa69
+--- OS_Lab-P/nachos-project-master/.git/objects/fe/caa50e2dc90124bb14246ca038a9916d74aa69	2026-02-04 16:30:10.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/objects/fe/caa50e2dc90124bb14246ca038a9916d74aa69	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-x-ç±¬0DY…Wú BZ`edcB»$ÜD§Mï!Ñ¯w`±N÷ΩwÁòŒXØñìvÎ)üBj¨¡bz›CN◊L$Ax<<ãÁ=ü£pg)FÑ^8_»2)ﬂ∆FE≤ª+‚‰\ÈÀ‚Iêôú˛À&YÖAΩ”5!»oçôÖﬁ∆ªcT∏Òï1•‘QËÁ5^ÿf´ö˘AïﬂP◊ºÕÈºFÈ
+\ No newline at end of file
+diff -ruN OS_Lab-P/nachos-project-master/.git/refs/heads/main OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/main
+--- OS_Lab-P/nachos-project-master/.git/refs/heads/main	2026-02-25 17:28:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/main	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-6b559635af7b940deb9b2d774452a876166bb200
+diff -ruN OS_Lab-P/nachos-project-master/.git/refs/heads/priority_sch OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/priority_sch
+--- OS_Lab-P/nachos-project-master/.git/refs/heads/priority_sch	2026-02-17 18:15:32.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/priority_sch	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-178217477e9efc435cdb9ecf9365d447c6c9c01d
+diff -ruN OS_Lab-P/nachos-project-master/.git/refs/heads/sleep_i OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/sleep_i
+--- OS_Lab-P/nachos-project-master/.git/refs/heads/sleep_i	2026-02-25 15:16:58.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/sleep_i	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-db6b8e91fac0374943ea75cf9e1bd47dd4d07566
+diff -ruN OS_Lab-P/nachos-project-master/.git/refs/heads/sleep_impl OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/sleep_impl
+--- OS_Lab-P/nachos-project-master/.git/refs/heads/sleep_impl	2026-02-25 14:54:49.000000000 +0530
++++ OS_Lab-/oslab_Sleep/nachos-project-master/.git/refs/heads/sleep_impl	1970-01-01 05:30:00.000000000 +0530
+@@ -1 +0,0 @@
+-178217477e9efc435cdb9ecf9365d447c6c9c01d
